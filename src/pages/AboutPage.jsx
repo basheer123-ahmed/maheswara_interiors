@@ -1,21 +1,24 @@
+import { ClipboardList, Hammer, Layers, Sparkles } from 'lucide-react';
 import PageBanner from '../components/PageBanner';
 import AboutSection from '../components/AboutSection';
 import WhyChooseUs from '../components/WhyChooseUs';
 import EnquiryBanner from '../components/EnquiryBanner';
 import { DESIGN_PROCESS } from '../data/interiorData';
 
+const PROCESS_ICONS = [ClipboardList, Layers, Hammer, Sparkles];
+
 export default function AboutPage() {
   return (
     <>
       <PageBanner
         currentPage="About Us"
-        eyebrow="Maheswara Interiors"
+        eyebrow="Maheswara Interiors · Vizianagaram"
         title="Crafting Functional, Stylish Residential Spaces"
-        description="Learn how Maheswara Interiors combines modern design sensibility with complete interior and home renovation execution."
+        description="Complete residential interior design, custom modular woodwork, and 18 home improvement services coordinated under one roof."
         backgroundImage="/images/about-studio.jpg"
       />
 
-      <AboutSection />
+      <AboutSection isDetailPage />
 
       <section className="section section--white">
         <div className="container">
@@ -31,13 +34,21 @@ export default function AboutPage() {
           </div>
 
           <div className="process-grid">
-            {DESIGN_PROCESS.map((item) => (
-              <article key={item.step} className="process-card">
-                <div className="process-card__step">{item.step}</div>
-                <h3 className="process-card__title">{item.title}</h3>
-                <p className="process-card__desc">{item.description}</p>
-              </article>
-            ))}
+            {DESIGN_PROCESS.map((item, idx) => {
+              const Icon = PROCESS_ICONS[idx];
+              return (
+                <article key={item.step} className="process-card">
+                  <div className="process-card__top">
+                    <span className="process-card__icon" aria-hidden="true">
+                      <Icon size={18} />
+                    </span>
+                    <span className="process-card__step">{item.step}</span>
+                  </div>
+                  <h3 className="process-card__title">{item.title}</h3>
+                  <p className="process-card__desc">{item.description}</p>
+                </article>
+              );
+            })}
           </div>
         </div>
       </section>
