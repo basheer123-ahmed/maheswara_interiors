@@ -1258,79 +1258,132 @@ button {
   transform: translate(2px, -2px);
 }
 
-/* About Section */
+/* About Section — Layered Architectural Editorial */
+.about-editorial {
+  background: linear-gradient(180deg, #faf6ee 0%, var(--color-beige) 100%);
+  border-bottom: 1px solid var(--color-border);
+}
+
 .about-grid {
   display: grid;
-  grid-template-columns: 1.05fr 1.15fr;
-  gap: 56px;
+  grid-template-columns: 0.96fr 1.18fr;
+  gap: 54px;
   align-items: center;
 }
 
 .about-visual {
-  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
 }
 
-.about-visual__frame {
+.about-collage {
+  position: relative;
+  padding-bottom: 24px;
+  padding-right: 22px;
+}
+
+.about-collage__offset {
+  position: absolute;
+  top: -10px;
+  left: -10px;
+  right: 34px;
+  bottom: 34px;
+  border: 1.5px solid rgba(181, 137, 61, 0.45);
+  border-radius: var(--radius-md);
+  pointer-events: none;
+}
+
+.about-collage__main {
+  position: relative;
   border-radius: var(--radius-md);
   overflow: hidden;
-  aspect-ratio: 4 / 4.4;
+  aspect-ratio: 4 / 4.2;
   box-shadow: var(--shadow-elevated);
   background-color: var(--color-sand);
+  border: 2px solid var(--color-white);
 }
 
 .about-visual__img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  transition: transform 0.65s var(--transition-smooth);
 }
 
-.about-visual__badge {
+.about-collage:hover .about-visual__img {
+  transform: scale(1.03);
+}
+
+.about-collage__inset {
   position: absolute;
-  bottom: 20px;
-  left: 20px;
-  right: 20px;
-  background-color: rgba(255, 253, 249, 0.96);
-  backdrop-filter: blur(12px);
+  right: 0;
+  bottom: 0;
+  width: 48%;
+  aspect-ratio: 16 / 10.5;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 5px solid var(--color-cream);
+  box-shadow: var(--shadow-elevated);
+  background-color: var(--color-sand);
+}
+
+.about-collage__inset img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-studio-card {
+  background-color: var(--color-white);
   padding: 18px 20px;
   border-radius: var(--radius-md);
-  border-left: 3px solid var(--color-gold);
-  box-shadow: var(--shadow-card);
+  border: 1px solid rgba(181, 137, 61, 0.3);
+  border-left: 4px solid var(--color-gold);
+  box-shadow: var(--shadow-soft);
   display: grid;
   gap: 10px;
 }
 
-.about-visual__badge-top {
+.about-studio-card__top {
   display: flex;
   flex-wrap: wrap;
-  align-items: flex-start;
+  align-items: center;
   justify-content: space-between;
   gap: 10px;
 }
 
-.about-visual__badge-title {
-  font-family: var(--font-serif);
-  font-size: 1.28rem;
+.about-studio-card__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.68rem;
   font-weight: 700;
-  color: var(--color-charcoal);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-gold-dark);
+  margin-bottom: 2px;
 }
 
-.about-visual__badge-sub {
-  font-size: 0.83rem;
-  color: var(--color-ink-muted);
-  margin-top: 2px;
+.about-studio-card__name {
+  font-family: var(--font-serif);
+  font-size: 1.32rem;
+  font-weight: 700;
+  color: var(--color-charcoal);
 }
 
 .about-visual__phone-pill {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 6px 11px;
+  padding: 7px 13px;
   border-radius: var(--radius-pill);
   background-color: var(--color-navy);
   color: var(--color-white);
   font-size: 0.78rem;
   font-weight: 600;
   flex-shrink: 0;
+  transition: background-color 0.2s ease;
 }
 
 .about-visual__phone-pill:hover {
@@ -1343,7 +1396,7 @@ button {
   gap: 7px;
   padding-top: 10px;
   border-top: 1px solid var(--color-border);
-  font-size: 0.81rem;
+  font-size: 0.82rem;
   color: var(--color-ink-muted);
   line-height: 1.45;
 }
@@ -1359,22 +1412,22 @@ button {
 }
 
 .about-content__lead {
-  margin: 16px 0 22px;
+  margin: 14px 0 22px;
 }
 
 .about-tabs {
   display: inline-flex;
   flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 20px;
+  gap: 6px;
+  margin-bottom: 22px;
   padding: 5px;
   border-radius: var(--radius-pill);
-  background-color: rgba(255, 255, 255, 0.75);
+  background-color: rgba(255, 255, 255, 0.84);
   border: 1px solid var(--color-border);
 }
 
 .about-tab-btn {
-  padding: 8px 16px;
+  padding: 8px 17px;
   border-radius: var(--radius-pill);
   font-size: 0.82rem;
   font-weight: 600;
@@ -1391,10 +1444,71 @@ button {
   color: var(--color-white);
 }
 
-.about-highlights {
+.about-bento-grid {
   display: grid;
-  gap: 12px;
-  margin-bottom: 28px;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin-bottom: 26px;
+}
+
+.about-bento-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 18px 18px 20px;
+  box-shadow: 0 6px 20px rgba(74, 61, 48, 0.04);
+  transition: transform 0.25s var(--transition-smooth), border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.about-bento-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--color-gold);
+  box-shadow: var(--shadow-card);
+}
+
+.about-bento-card--wide {
+  grid-column: 1 / -1;
+  background: linear-gradient(135deg, #fffdf9 0%, #f6eee0 100%);
+  border-color: rgba(181, 137, 61, 0.35);
+}
+
+.about-bento-card__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.about-bento-card__icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: var(--color-beige);
+  color: var(--color-gold-dark);
+  display: grid;
+  place-items: center;
+}
+
+.about-bento-card__num {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: rgba(147, 107, 40, 0.55);
+}
+
+.about-bento-card__title {
+  font-family: var(--font-serif);
+  font-size: 1.24rem;
+  font-weight: 600;
+  color: var(--color-charcoal);
+  margin-bottom: 5px;
+  line-height: 1.2;
+}
+
+.about-bento-card__desc {
+  font-size: 0.85rem;
+  color: var(--color-ink-muted);
+  line-height: 1.55;
 }
 
 .about-scope-directory {
@@ -2504,6 +2618,7 @@ button {
     padding: 26px 20px;
   }
 
+  .about-bento-grid,
   .services-grid,
   .gallery-grid,
   .pillars-grid,
@@ -2600,6 +2715,7 @@ button {
     padding: 26px 20px;
   }
 
+  .about-bento-grid,
   .services-grid,
   .gallery-grid,
   .pillars-grid,

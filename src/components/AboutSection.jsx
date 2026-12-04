@@ -1,32 +1,46 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Check, MapPin, MessageCircle, Phone } from 'lucide-react';
+import { ArrowRight, Check, MapPin, MessageCircle, Phone, Sparkles } from 'lucide-react';
 import { ABOUT_HIGHLIGHTS, BUSINESS_INFO, SERVICE_CATEGORIES, SERVICES } from '../data/interiorData';
 
 export default function AboutSection({ isDetailPage = false }) {
   const [activeTab, setActiveTab] = useState('highlights');
 
   return (
-    <section id="about" className="section section--beige">
+    <section id="about" className="section about-editorial">
       <div className="container about-grid">
+        {/* Left Layered Architectural Visual */}
         <div className="about-visual">
-          <div className="about-visual__frame">
-            <img
-              src="/images/about-studio.jpg"
-              alt="Custom walnut foyer console and travertine interior styling by Maheswara Interiors"
-              className="about-visual__img"
-              loading="lazy"
-            />
+          <div className="about-collage">
+            <div className="about-collage__offset" aria-hidden="true" />
+            <div className="about-collage__main">
+              <img
+                src="/images/about-studio.jpg"
+                alt="Custom walnut foyer console and travertine interior styling by Maheswara Interiors"
+                className="about-visual__img"
+                loading="lazy"
+              />
+            </div>
+
+            <div className="about-collage__inset">
+              <img
+                src="/images/service-false-ceilings.jpg"
+                alt="Indian residential living, dining and false ceiling work by Maheswara Interiors"
+                loading="lazy"
+              />
+            </div>
           </div>
 
-          <div className="about-visual__badge">
-            <div className="about-visual__badge-top">
+          <div className="about-studio-card">
+            <div className="about-studio-card__top">
               <div>
-                <div className="about-visual__badge-title">{BUSINESS_INFO.name}</div>
-                <div className="about-visual__badge-sub">
-                  Complete Home &amp; Renovation Solutions Under One Roof
+                <div className="about-studio-card__eyebrow">
+                  <Sparkles size={12} />
+                  <span>Vizianagaram Interior Studio</span>
                 </div>
+                <div className="about-studio-card__name">{BUSINESS_INFO.name}</div>
               </div>
+
               <a
                 href={BUSINESS_INFO.phoneHref}
                 className="about-visual__phone-pill"
@@ -49,15 +63,14 @@ export default function AboutSection({ isDetailPage = false }) {
           </div>
         </div>
 
-        <div>
+        {/* Right Editorial Content & Interactive Highlights */}
+        <div className="about-content">
           <span className="eyebrow">About Us</span>
           <h2 className="section-heading">Complete Home &amp; Interior Solutions in Vizianagaram</h2>
           <p className="section-lead about-content__lead">
-            <strong>Maheswara Interiors</strong> is a residential interior design and complete home improvement
-            service provider in Vizianagaram dedicated to creating modern, functional, and inviting living spaces.
-            From custom modular kitchens, TV units, wardrobes, and pooja units to electrical, plumbing, tiling,
-            glass, false ceilings, UPVC windows, waterproofing, and full renovations &mdash; we deliver coordinated
-            workmanship with careful attention to detail.
+            <strong>Maheswara Interiors</strong> brings modern residential design, precision woodwork, and 18
+            essential home improvement trades together under one roof &mdash; creating functional, stylish homes
+            with attentive finishing from start to handover.
           </p>
 
           <div className="about-tabs" role="tablist" aria-label="Explore Maheswara Interiors overview">
@@ -68,7 +81,7 @@ export default function AboutSection({ isDetailPage = false }) {
               className={`about-tab-btn ${activeTab === 'highlights' ? 'about-tab-btn--active' : ''}`}
               onClick={() => setActiveTab('highlights')}
             >
-              Why Families Trust Us
+              Our Craft &amp; Standards
             </button>
             <button
               type="button"
@@ -82,17 +95,21 @@ export default function AboutSection({ isDetailPage = false }) {
           </div>
 
           {activeTab === 'highlights' ? (
-            <div className="about-highlights">
-              {ABOUT_HIGHLIGHTS.map((item) => (
-                <div key={item.title} className="about-highlight-item">
-                  <span className="about-highlight-item__icon" aria-hidden="true">
-                    <Check size={16} strokeWidth={2.4} />
-                  </span>
-                  <div>
-                    <h3 className="about-highlight-item__title">{item.title}</h3>
-                    <p className="about-highlight-item__desc">{item.description}</p>
+            <div className="about-bento-grid">
+              {ABOUT_HIGHLIGHTS.map((item, idx) => (
+                <article
+                  key={item.title}
+                  className={`about-bento-card ${idx === ABOUT_HIGHLIGHTS.length - 1 ? 'about-bento-card--wide' : ''}`}
+                >
+                  <div className="about-bento-card__head">
+                    <span className="about-bento-card__icon" aria-hidden="true">
+                      <Check size={14} strokeWidth={2.5} />
+                    </span>
+                    <span className="about-bento-card__num">0{idx + 1}</span>
                   </div>
-                </div>
+                  <h3 className="about-bento-card__title">{item.title}</h3>
+                  <p className="about-bento-card__desc">{item.description}</p>
+                </article>
               ))}
             </div>
           ) : (
