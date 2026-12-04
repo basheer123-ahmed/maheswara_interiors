@@ -1,7 +1,19 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, ArrowUpRight, ChevronLeft, ChevronRight, MessageCircle, Phone, Sparkles } from 'lucide-react';
-import { BUSINESS_INFO, buildWhatsappUrl } from '../data/interiorData';
+import {
+  ArrowRight,
+  ArrowUpRight,
+  Check,
+  ChevronLeft,
+  ChevronRight,
+  Compass,
+  Layers,
+  MapPin,
+  MessageCircle,
+  Phone,
+  Sparkles,
+} from 'lucide-react';
+import { BUSINESS_INFO, SERVICES, buildWhatsappUrl } from '../data/interiorData';
 
 const HERO_ROOMS = [
   {
@@ -38,26 +50,7 @@ const HERO_ROOMS = [
   },
 ];
 
-const MARQUEE_DISCIPLINES = [
-  'Modular Kitchens',
-  'TV Units',
-  'Wardrobes',
-  'Pooja Units',
-  'Hall Partitions',
-  'Crockery Units',
-  'Wallpaper',
-  'Electrical Works',
-  'Blinds & Wallpapers',
-  'Granite & Tiles Works',
-  'Glass Works',
-  'Plumbing Works',
-  'Painting Works',
-  'UPVC Windows',
-  'Waterproofing Works',
-  'False Ceilings',
-  'Renovation Works',
-  'Aluminium Fabrication',
-];
+const MARQUEE_DISCIPLINES = SERVICES.map((service) => service.title);
 
 const FEATURED_SHOWCASE = [
   {
@@ -86,10 +79,51 @@ const FEATURED_SHOWCASE = [
   },
 ];
 
+const QUICK_SPACES = [
+  {
+    id: 'kitchen',
+    tab: 'Kitchen',
+    title: 'Modular Kitchens',
+    tag: 'Signature Cabinetry',
+    image: '/images/service-modular-kitchen.jpg',
+    specs: ['L, U & Island Layouts', 'Soft-Close Hardware', 'Quartz & Granite Tops'],
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I want a quote for a Modular Kitchen in Vizianagaram.'),
+  },
+  {
+    id: 'wardrobe',
+    tab: 'Wardrobe',
+    title: 'Custom Wardrobes',
+    tag: 'Bedroom Storage',
+    image: '/images/service-wardrobes.jpg',
+    specs: ['Sliding & Hinged Doors', 'Lofts & Dressing Niches', 'Warm Matte & Wood Finishes'],
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I want a quote for Custom Wardrobes in Vizianagaram.'),
+  },
+  {
+    id: 'living',
+    tab: 'Living & TV',
+    title: 'TV Units & Ceilings',
+    tag: 'Living Aesthetics',
+    image: '/images/service-tv-unit.jpg',
+    specs: ['Fluted Wood Panelling', 'Concealed Wiring', 'Warm Cove Lighting'],
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I want a quote for Living Room & TV Unit in Vizianagaram.'),
+  },
+  {
+    id: 'pooja',
+    tab: 'Pooja Room',
+    title: 'Pooja Units',
+    tag: 'Traditional Craft',
+    image: '/images/service-pooja-unit.jpg',
+    specs: ['Carved Jaali Work', 'Backlit Brass Accents', 'Neat Storage Drawers'],
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I want a quote for a Pooja Unit in Vizianagaram.'),
+  },
+];
+
 export default function Hero() {
   const [activeRoomIndex, setActiveRoomIndex] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
   const [touchStartX, setTouchStartX] = useState(null);
+  const [activeSpaceIndex, setActiveSpaceIndex] = useState(0);
+  const activeSpace = QUICK_SPACES[activeSpaceIndex];
 
   useEffect(() => {
     if (isPaused) return undefined;
@@ -199,24 +233,22 @@ export default function Hero() {
       <section className="hero-intro-band" aria-label="Maheswara Interiors Introduction">
         <div className="container">
           <div className="hero-intro-band__inner">
-            <div>
+            <div className="hero-intro-left">
               <div className="hero-editorial__eyebrow">
                 <Sparkles size={13} />
-                <span>{BUSINESS_INFO.name} &middot; VIZIANAGARAM</span>
+                <span>{BUSINESS_INFO.name} &middot; {BUSINESS_INFO.city.toUpperCase()}</span>
               </div>
 
               <h1 className="hero-intro-band__title">
                 Transforming Spaces Into <em>Timeless, Beautiful</em> Homes
               </h1>
-            </div>
 
-            <div className="hero-intro-band__right">
               <p className="hero-intro-band__desc">
                 Trusted home interior designers in Vizianagaram, Andhra Pradesh &mdash; modular kitchens, custom
                 wardrobes, TV units, pooja rooms, false ceilings, and complete home renovations.
               </p>
 
-              <div className="hero-full__actions" style={{ marginBottom: 0 }}>
+              <div className="hero-intro-actions">
                 <a
                   href={BUSINESS_INFO.primaryWhatsappUrl}
                   target="_blank"
@@ -232,27 +264,103 @@ export default function Hero() {
                   <ArrowRight size={16} />
                 </Link>
 
-                <a href={BUSINESS_INFO.phoneHref} className="btn btn--charcoal">
-                  <Phone size={15} />
-                  <span>{BUSINESS_INFO.phoneDisplay}</span>
+                <a href={BUSINESS_INFO.phoneHref} className="hero-phone-pill" aria-label={`Call ${BUSINESS_INFO.phoneDisplay}`}>
+                  <span className="hero-phone-pill__icon">
+                    <Phone size={14} />
+                  </span>
+                  <span>
+                    <small>Direct Call</small>
+                    <strong>{BUSINESS_INFO.phoneDisplay}</strong>
+                  </span>
                 </a>
+              </div>
+            </div>
+
+            <div className="hero-space-studio" aria-label="Interactive Space Preview">
+              <div className="hero-space-studio__tabs" role="tablist" aria-label="Select room space">
+                {QUICK_SPACES.map((space, index) => (
+                  <button
+                    key={space.id}
+                    type="button"
+                    role="tab"
+                    aria-selected={index === activeSpaceIndex}
+                    className={`hero-space-tab ${index === activeSpaceIndex ? 'hero-space-tab--active' : ''}`}
+                    onClick={() => setActiveSpaceIndex(index)}
+                  >
+                    {space.tab}
+                  </button>
+                ))}
+              </div>
+
+              <div className="hero-space-studio__card">
+                <div className="hero-space-studio__media">
+                  <img
+                    key={activeSpace.image}
+                    src={activeSpace.image}
+                    alt={`${activeSpace.title} in ${BUSINESS_INFO.city}`}
+                    className="hero-space-studio__img"
+                  />
+                  <span className="hero-space-studio__badge">{activeSpace.tag}</span>
+                </div>
+
+                <div className="hero-space-studio__body">
+                  <h2 className="hero-space-studio__title">{activeSpace.title}</h2>
+                  <ul className="hero-space-studio__specs">
+                    {activeSpace.specs.map((spec) => (
+                      <li key={spec}>
+                        <Check size={13} aria-hidden="true" />
+                        <span>{spec}</span>
+                      </li>
+                    ))}
+                  </ul>
+
+                  <a
+                    href={activeSpace.whatsappUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hero-space-studio__cta"
+                  >
+                    <span>Get {activeSpace.tab} Estimate</span>
+                    <ArrowUpRight size={15} />
+                  </a>
+                </div>
               </div>
             </div>
           </div>
 
           <div className="hero-intro-pillars">
-            <div className="hero-intro-pillar">
-              <span className="hero-intro-pillar__label">Design &amp; Woodwork</span>
-              <span className="hero-intro-pillar__val">Modular Kitchens, Wardrobes, TV &amp; Pooja Units</span>
-            </div>
-            <div className="hero-intro-pillar">
-              <span className="hero-intro-pillar__label">Complete Execution</span>
-              <span className="hero-intro-pillar__val">18 Specialized Interior &amp; Renovation Trades</span>
-            </div>
-            <div className="hero-intro-pillar">
-              <span className="hero-intro-pillar__label">Vizianagaram Studio</span>
-              <span className="hero-intro-pillar__val">Dasannapet Main Rd, Andhra Pradesh 535002</span>
-            </div>
+            <a href="#services" className="hero-intro-pillar hero-intro-pillar--interactive">
+              <span className="hero-intro-pillar__icon" aria-hidden="true">
+                <Compass size={17} />
+              </span>
+              <div>
+                <span className="hero-intro-pillar__label">01 &middot; Design &amp; Woodwork</span>
+                <span className="hero-intro-pillar__val">Modular Kitchens, Wardrobes, TV &amp; Pooja Units</span>
+              </div>
+              <ArrowUpRight size={16} className="hero-intro-pillar__arrow" aria-hidden="true" />
+            </a>
+
+            <a href="#services" className="hero-intro-pillar hero-intro-pillar--interactive">
+              <span className="hero-intro-pillar__icon" aria-hidden="true">
+                <Layers size={17} />
+              </span>
+              <div>
+                <span className="hero-intro-pillar__label">02 &middot; Complete Execution</span>
+                <span className="hero-intro-pillar__val">18 Specialized Interior &amp; Renovation Trades</span>
+              </div>
+              <ArrowUpRight size={16} className="hero-intro-pillar__arrow" aria-hidden="true" />
+            </a>
+
+            <a href="#location" className="hero-intro-pillar hero-intro-pillar--interactive">
+              <span className="hero-intro-pillar__icon" aria-hidden="true">
+                <MapPin size={17} />
+              </span>
+              <div>
+                <span className="hero-intro-pillar__label">03 &middot; Vizianagaram Studio</span>
+                <span className="hero-intro-pillar__val">Dasannapet Main Rd, Andhra Pradesh 535002</span>
+              </div>
+              <ArrowUpRight size={16} className="hero-intro-pillar__arrow" aria-hidden="true" />
+            </a>
           </div>
         </div>
       </section>

@@ -13,7 +13,6 @@ export default function AboutSection({ isDetailPage = false }) {
               src="/images/service-false-ceilings.jpg"
               alt="Authentic Indian residential living and dining interior by Maheswara Interiors"
               className="about-luxury-img"
-              loading="lazy"
             />
           </div>
 

@@ -13,11 +13,26 @@ export const BUSINESS_INFO = {
   primaryWhatsappUrl: buildWhatsappUrl(
     'Hello Maheswara Interiors, I would like to enquire about interior design services.'
   ),
+  locality: 'Dasannapet Main Rd, Jammu Narayana Puram Rural',
+  city: 'Vizianagaram',
+  state: 'Andhra Pradesh',
+  postalCode: '535002',
   address: 'Dasannapet Main Rd, Jammu Narayana Puram Rural, Vizianagaram, Andhra Pradesh 535002',
+  serviceAreas: [
+    'Dasannapet',
+    'Jammu Narayana Puram Rural',
+    'Vizianagaram Town',
+    'Cantonment',
+    'Poolbagh',
+    'Kothapeta',
+    'Nellimarla',
+  ],
   mapsUrl:
     'https://www.google.com/maps/search/?api=1&query=Dasannapet+Main+Rd,+Jammu+Narayana+Puram+Rural,+Vizianagaram,+Andhra+Pradesh+535002',
+  directionsUrl:
+    'https://www.google.com/maps/dir/?api=1&destination=Dasannapet+Main+Rd,+Jammu+Narayana+Puram+Rural,+Vizianagaram,+Andhra+Pradesh+535002',
   mapsEmbedUrl:
-    'https://maps.google.com/maps?q=Dasannapet+Main+Rd,+Jammu+Narayana+Puram+Rural,+Vizianagaram,+Andhra+Pradesh+535002&t=&z=15&ie=UTF8&iwloc=&output=embed',
+    'https://maps.google.com/maps?q=Dasannapet+Main+Rd,+Jammu+Narayana+Puram+Rural,+Vizianagaram,+Andhra+Pradesh+535002&t=&z=16&ie=UTF8&iwloc=&output=embed',
   emailPlaceholder: 'Enquire directly on phone or WhatsApp',
 };
 
@@ -46,29 +61,29 @@ export const SERVICES = [
     description:
       'Ergonomic L-shaped, U-shaped, parallel, and island kitchens crafted with durable cabinetry, soft-close hardware, and smart storage layouts.',
     image: '/images/service-modular-kitchen.jpg',
-    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Modular Kitchens.'),
-  },
-  {
-    id: 'tv-units',
-    number: '02',
-    title: 'TV Units',
-    category: 'woodwork',
-    categoryLabel: 'Woodwork & Cabinetry',
-    description:
-      'Custom entertainment walls combining fluted wood panelling, stone textures, concealed wiring, and floating storage consoles.',
-    image: '/images/service-tv-unit.jpg',
-    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about TV Units.'),
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Modular Kitchens in Vizianagaram.'),
   },
   {
     id: 'wardrobes',
-    number: '03',
+    number: '02',
     title: 'Wardrobes',
     category: 'woodwork',
     categoryLabel: 'Woodwork & Cabinetry',
     description:
       'Floor-to-ceiling hinged and sliding wardrobes tailored with organized drawers, lofts, dressing niches, and refined finishes.',
     image: '/images/service-wardrobes.jpg',
-    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Wardrobes.'),
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Wardrobes in Vizianagaram.'),
+  },
+  {
+    id: 'tv-units',
+    number: '03',
+    title: 'TV Units',
+    category: 'woodwork',
+    categoryLabel: 'Woodwork & Cabinetry',
+    description:
+      'Custom entertainment walls combining fluted wood panelling, stone textures, concealed wiring, and floating storage consoles.',
+    image: '/images/service-tv-unit.jpg',
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about TV Units in Vizianagaram.'),
   },
   {
     id: 'pooja-units',
@@ -79,73 +94,73 @@ export const SERVICES = [
     description:
       'Serene mandir spaces featuring carved jaali work, warm backlit panels, brass accents, and neat bottom utility drawers.',
     image: '/images/service-pooja-unit.jpg',
-    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Pooja Units.'),
-  },
-  {
-    id: 'hall-partitions',
-    number: '05',
-    title: 'Hall Partitions',
-    category: 'woodwork',
-    categoryLabel: 'Woodwork & Cabinetry',
-    description:
-      'Architectural room dividers in vertical timber louvers, metal frames, and fluted glass that define living and dining zones.',
-    image: '/images/service-hall-partition.jpg',
-    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Hall Partitions.'),
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Pooja Units in Vizianagaram.'),
   },
   {
     id: 'crockery-units',
-    number: '06',
+    number: '05',
     title: 'Crockery Units',
     category: 'woodwork',
     categoryLabel: 'Woodwork & Cabinetry',
     description:
       'Elegant dining display cabinets with glass shutters, warm internal shelf lighting, and spacious buffet storage below.',
     image: '/images/service-crockery-unit.jpg',
-    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Crockery Units.'),
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Crockery Units in Vizianagaram.'),
+  },
+  {
+    id: 'hall-partitions',
+    number: '06',
+    title: 'Hall Partitions',
+    category: 'woodwork',
+    categoryLabel: 'Woodwork & Cabinetry',
+    description:
+      'Architectural room dividers in vertical timber louvers, metal frames, and fluted glass that define living and dining zones.',
+    image: '/images/service-hall-partition.jpg',
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Hall Partitions in Vizianagaram.'),
+  },
+  {
+    id: 'false-ceilings',
+    number: '07',
+    title: 'False Ceilings',
+    category: 'finishes',
+    categoryLabel: 'Walls, Glass & Ceilings',
+    description:
+      'Architectural gypsum and POP ceiling designs with concealed cove illumination, recessed downlights, and clean lines.',
+    image: '/images/service-false-ceilings.jpg',
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about False Ceilings in Vizianagaram.'),
+  },
+  {
+    id: 'painting-works',
+    number: '08',
+    title: 'Painting Works',
+    category: 'finishes',
+    categoryLabel: 'Walls, Glass & Ceilings',
+    description:
+      'Smooth putty preparation, luxury emulsion finishes, textured feature walls, and crisp interior & exterior painting.',
+    image: '/images/service-painting.jpg',
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Painting Works in Vizianagaram.'),
   },
   {
     id: 'wallpaper',
-    number: '07',
+    number: '09',
     title: 'Wallpaper',
     category: 'finishes',
     categoryLabel: 'Walls, Glass & Ceilings',
     description:
       'Curated designer wallpapers, subtle linen textures, and accent wall installations that bring warmth and depth to living spaces.',
     image: '/images/service-wallpaper.jpg',
-    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Wallpaper.'),
-  },
-  {
-    id: 'electrical-works',
-    number: '08',
-    title: 'Electrical Works',
-    category: 'technical',
-    categoryLabel: 'Civil, Utility & Renovation',
-    description:
-      'Complete concealed wiring, modular switchboards, ambient lighting circuits, and safe load distribution for modern homes.',
-    image: '/images/service-electrical.jpg',
-    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Electrical Works.'),
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Wallpaper in Vizianagaram.'),
   },
   {
     id: 'blinds-wallpapers',
-    number: '09',
+    number: '10',
     title: 'Blinds & Wallpapers',
     category: 'finishes',
     categoryLabel: 'Walls, Glass & Ceilings',
     description:
       'Coordinated window blinds, Roman shades, and custom wallcoverings designed to balance natural daylight and privacy.',
     image: '/images/service-blinds-wallpapers.jpg',
-    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Blinds & Wallpapers.'),
-  },
-  {
-    id: 'granite-tiles-works',
-    number: '10',
-    title: 'Granite & Tiles Works',
-    category: 'technical',
-    categoryLabel: 'Civil, Utility & Renovation',
-    description:
-      'Precision flooring, kitchen granite platforms, wall dado cladding, and seamless tile laying for kitchens, baths, and foyers.',
-    image: '/images/service-granite-tiles.jpg',
-    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Granite & Tiles Works.'),
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Blinds & Wallpapers in Vizianagaram.'),
   },
   {
     id: 'glass-works',
@@ -156,84 +171,84 @@ export const SERVICES = [
     description:
       'Toughened glass partitions, shower enclosures, balustrades, fluted glass shutters, and custom mirrors fitted with clean hardware.',
     image: '/images/service-glass-works.jpg',
-    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Glass Works.'),
-  },
-  {
-    id: 'plumbing-works',
-    number: '12',
-    title: 'Plumbing Works',
-    category: 'technical',
-    categoryLabel: 'Civil, Utility & Renovation',
-    description:
-      'Reliable concealed piping, bathroom and kitchen fixture installations, sanitaryware fitting, and utility line upgrades.',
-    image: '/images/service-plumbing.jpg',
-    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Plumbing Works.'),
-  },
-  {
-    id: 'painting-works',
-    number: '13',
-    title: 'Painting Works',
-    category: 'finishes',
-    categoryLabel: 'Walls, Glass & Ceilings',
-    description:
-      'Smooth putty preparation, luxury emulsion finishes, textured feature walls, and crisp interior & exterior painting.',
-    image: '/images/service-painting.jpg',
-    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Painting Works.'),
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Glass Works in Vizianagaram.'),
   },
   {
     id: 'upvc-windows',
-    number: '14',
+    number: '12',
     title: 'UPVC Windows',
     category: 'finishes',
     categoryLabel: 'Walls, Glass & Ceilings',
     description:
       'Weather-sealed, sound-insulated sliding and casement UPVC window systems built for thermal comfort and low maintenance.',
     image: '/images/service-upvc-windows.jpg',
-    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about UPVC Windows.'),
-  },
-  {
-    id: 'waterproofing-works',
-    number: '15',
-    title: 'Waterproofing Works',
-    category: 'technical',
-    categoryLabel: 'Civil, Utility & Renovation',
-    description:
-      'Protective damp-proofing and waterproofing treatments for terraces, bathrooms, balconies, and external walls.',
-    image: '/images/service-waterproofing.jpg',
-    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Waterproofing Works.'),
-  },
-  {
-    id: 'false-ceilings',
-    number: '16',
-    title: 'False Ceilings',
-    category: 'finishes',
-    categoryLabel: 'Walls, Glass & Ceilings',
-    description:
-      'Architectural gypsum and POP ceiling designs with concealed cove illumination, recessed downlights, and clean lines.',
-    image: '/images/service-false-ceilings.jpg',
-    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about False Ceilings.'),
-  },
-  {
-    id: 'renovation-works',
-    number: '17',
-    title: 'Renovation Works',
-    category: 'technical',
-    categoryLabel: 'Civil, Utility & Renovation',
-    description:
-      'End-to-end residential remodelling, structural layout updates, flooring replacements, and complete home makeovers.',
-    image: '/images/service-renovation.jpg',
-    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Renovation Works.'),
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about UPVC Windows in Vizianagaram.'),
   },
   {
     id: 'aluminium-fabrication',
-    number: '18',
+    number: '13',
     title: 'Aluminium Fabrication',
     category: 'finishes',
     categoryLabel: 'Walls, Glass & Ceilings',
     description:
       'Slim-profile anodized aluminium sliding doors, glass partitions, utility enclosures, and durable custom architectural frames.',
     image: '/images/service-aluminium-fabrication.jpg',
-    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Aluminium Fabrication.'),
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Aluminium Fabrication in Vizianagaram.'),
+  },
+  {
+    id: 'granite-tiles-works',
+    number: '14',
+    title: 'Granite & Tiles Works',
+    category: 'technical',
+    categoryLabel: 'Civil, Utility & Renovation',
+    description:
+      'Precision flooring, kitchen granite platforms, wall dado cladding, and seamless tile laying for kitchens, baths, and foyers.',
+    image: '/images/service-granite-tiles.jpg',
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Granite & Tiles Works in Vizianagaram.'),
+  },
+  {
+    id: 'electrical-works',
+    number: '15',
+    title: 'Electrical Works',
+    category: 'technical',
+    categoryLabel: 'Civil, Utility & Renovation',
+    description:
+      'Complete concealed wiring, modular switchboards, ambient lighting circuits, and safe load distribution for modern homes.',
+    image: '/images/service-electrical.jpg',
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Electrical Works in Vizianagaram.'),
+  },
+  {
+    id: 'plumbing-works',
+    number: '16',
+    title: 'Plumbing Works',
+    category: 'technical',
+    categoryLabel: 'Civil, Utility & Renovation',
+    description:
+      'Reliable concealed piping, bathroom and kitchen fixture installations, sanitaryware fitting, and utility line upgrades.',
+    image: '/images/service-plumbing.jpg',
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Plumbing Works in Vizianagaram.'),
+  },
+  {
+    id: 'waterproofing-works',
+    number: '17',
+    title: 'Waterproofing Works',
+    category: 'technical',
+    categoryLabel: 'Civil, Utility & Renovation',
+    description:
+      'Protective damp-proofing and waterproofing treatments for terraces, bathrooms, balconies, and external walls.',
+    image: '/images/service-waterproofing.jpg',
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Waterproofing Works in Vizianagaram.'),
+  },
+  {
+    id: 'renovation-works',
+    number: '18',
+    title: 'Renovation Works',
+    category: 'technical',
+    categoryLabel: 'Civil, Utility & Renovation',
+    description:
+      'End-to-end residential remodelling, structural layout updates, flooring replacements, and complete home makeovers.',
+    image: '/images/service-renovation.jpg',
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Renovation Works in Vizianagaram.'),
   },
 ];
 

@@ -2,6 +2,7 @@ import Hero from '../components/Hero';
 import AboutSection from '../components/AboutSection';
 import ServicesSection from '../components/ServicesSection';
 import WhyChooseUs from '../components/WhyChooseUs';
+import StudioLocationSection from '../components/StudioLocationSection';
 import EnquiryBanner from '../components/EnquiryBanner';
 
 export default function HomePage() {
@@ -9,8 +10,9 @@ export default function HomePage() {
     <>
       <Hero />
       <AboutSection />
-      <ServicesSection previewLimit={6} />
+      <ServicesSection />
       <WhyChooseUs />
+      <StudioLocationSection />
       <EnquiryBanner />
     </>
   );
