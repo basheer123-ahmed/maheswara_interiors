@@ -89,7 +89,6 @@ const FEATURED_SHOWCASE = [
 export default function Hero() {
   const [activeRoomIndex, setActiveRoomIndex] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
-  const activeRoom = HERO_ROOMS[activeRoomIndex];
 
   useEffect(() => {
     if (isPaused) return undefined;
@@ -141,44 +140,6 @@ export default function Hero() {
         >
           <ChevronRight size={20} />
         </button>
-
-        <div className="container hero-full__overlay hero-full__overlay--clean">
-          <div className="hero-full__controls hero-full__controls--wide">
-            <div className="hero-full__caption-pill">
-              <div>
-                <span className="hero-showcase-frame__tag">
-                  0{activeRoomIndex + 1} / 0{HERO_ROOMS.length} &middot; {activeRoom.tag}
-                </span>
-                <div className="hero-full__caption-text">{activeRoom.caption}</div>
-              </div>
-              <a
-                href={activeRoom.whatsappUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="hero-showcase-frame__cta"
-              >
-                <MessageCircle size={14} />
-                <span>Enquire</span>
-              </a>
-            </div>
-
-            <div className="hero-full__tabs" role="tablist" aria-label="Preview featured interior rooms">
-              {HERO_ROOMS.map((room, index) => (
-                <button
-                  key={room.id}
-                  type="button"
-                  role="tab"
-                  aria-selected={index === activeRoomIndex}
-                  className={`hero-room-tab ${index === activeRoomIndex ? 'hero-room-tab--active' : ''}`}
-                  onClick={() => setActiveRoomIndex(index)}
-                >
-                  <span className="hero-room-tab__num">0{index + 1}</span>
-                  <span>{room.label}</span>
-                </button>
-              ))}
-            </div>
-          </div>
-        </div>
       </section>
 
       <div className="discipline-ribbon" aria-label="Interior Disciplines">
@@ -216,8 +177,8 @@ export default function Hero() {
 
           <div className="hero-intro-band__right">
             <p className="hero-intro-band__desc">
-              Bespoke residential interiors and complete home improvement solutions &mdash; modular kitchens, wardrobes,
-              TV units, pooja rooms, ceilings, and full renovations.
+              Trusted home interior designers in Vizianagaram, Andhra Pradesh &mdash; modular kitchens, custom
+              wardrobes, TV units, pooja rooms, false ceilings, and complete home renovations.
             </p>
 
             <div className="hero-full__actions" style={{ marginBottom: 0 }}>
