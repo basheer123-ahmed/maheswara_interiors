@@ -64,7 +64,7 @@ const FEATURED_SHOWCASE = [
     tag: 'Signature Cabinetry',
     title: 'Modular Kitchens',
     subtitle: 'Ergonomic layouts, soft-close hardware & quartz finishes.',
-    image: '/images/gallery-kitchen.jpg',
+    image: '/images/service-modular-kitchen.jpg',
     to: '/projects',
     featured: true,
   },
@@ -72,7 +72,7 @@ const FEATURED_SHOWCASE = [
     tag: 'Living Aesthetics',
     title: 'Living & TV Units',
     subtitle: 'Fluted timber, stone backdrops & warm concealed lighting.',
-    image: '/images/gallery-living-tv.jpg',
+    image: '/images/service-tv-unit.jpg',
     to: '/projects',
     featured: false,
   },
@@ -140,6 +140,20 @@ export default function Hero() {
         >
           <ChevronRight size={20} />
         </button>
+
+        <div className="hero-full__dots" role="tablist" aria-label="Slide selector">
+          {HERO_ROOMS.map((room, index) => (
+            <button
+              key={room.id}
+              type="button"
+              role="tab"
+              aria-selected={index === activeRoomIndex}
+              aria-label={`Show ${room.label}`}
+              className={`hero-full__dot ${index === activeRoomIndex ? 'hero-full__dot--active' : ''}`}
+              onClick={() => setActiveRoomIndex(index)}
+            />
+          ))}
+        </div>
       </section>
 
       <div className="discipline-ribbon" aria-label="Interior Disciplines">
@@ -163,44 +177,61 @@ export default function Hero() {
       </div>
 
       <section className="hero-intro-band" aria-label="Maheswara Interiors Introduction">
-        <div className="container hero-intro-band__inner">
-          <div>
-            <div className="hero-editorial__eyebrow">
-              <Sparkles size={13} />
-              <span>{BUSINESS_INFO.name} &middot; VIZIANAGARAM</span>
+        <div className="container">
+          <div className="hero-intro-band__inner">
+            <div>
+              <div className="hero-editorial__eyebrow">
+                <Sparkles size={13} />
+                <span>{BUSINESS_INFO.name} &middot; VIZIANAGARAM</span>
+              </div>
+
+              <h1 className="hero-intro-band__title">
+                Transforming Spaces Into <em>Timeless, Beautiful</em> Homes
+              </h1>
             </div>
 
-            <h1 className="hero-intro-band__title">
-              Transforming Spaces Into <em>Timeless, Beautiful</em> Homes
-            </h1>
+            <div className="hero-intro-band__right">
+              <p className="hero-intro-band__desc">
+                Trusted home interior designers in Vizianagaram, Andhra Pradesh &mdash; modular kitchens, custom
+                wardrobes, TV units, pooja rooms, false ceilings, and complete home renovations.
+              </p>
+
+              <div className="hero-full__actions" style={{ marginBottom: 0 }}>
+                <a
+                  href={BUSINESS_INFO.primaryWhatsappUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn--primary"
+                >
+                  <MessageCircle size={16} />
+                  <span>Enquire Now</span>
+                </a>
+
+                <Link to="/projects" className="btn btn--outline-dark">
+                  <span>Explore Our Work</span>
+                  <ArrowRight size={16} />
+                </Link>
+
+                <a href={BUSINESS_INFO.phoneHref} className="btn btn--charcoal">
+                  <Phone size={15} />
+                  <span>{BUSINESS_INFO.phoneDisplay}</span>
+                </a>
+              </div>
+            </div>
           </div>
 
-          <div className="hero-intro-band__right">
-            <p className="hero-intro-band__desc">
-              Trusted home interior designers in Vizianagaram, Andhra Pradesh &mdash; modular kitchens, custom
-              wardrobes, TV units, pooja rooms, false ceilings, and complete home renovations.
-            </p>
-
-            <div className="hero-full__actions" style={{ marginBottom: 0 }}>
-              <a
-                href={BUSINESS_INFO.primaryWhatsappUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn btn--primary"
-              >
-                <MessageCircle size={16} />
-                <span>Enquire Now</span>
-              </a>
-
-              <Link to="/projects" className="btn btn--outline-dark">
-                <span>Explore Our Work</span>
-                <ArrowRight size={16} />
-              </Link>
-
-              <a href={BUSINESS_INFO.phoneHref} className="btn btn--outline-dark">
-                <Phone size={15} />
-                <span>{BUSINESS_INFO.phoneDisplay}</span>
-              </a>
+          <div className="hero-intro-pillars">
+            <div className="hero-intro-pillar">
+              <span className="hero-intro-pillar__label">Design &amp; Woodwork</span>
+              <span className="hero-intro-pillar__val">Modular Kitchens, Wardrobes, TV &amp; Pooja Units</span>
+            </div>
+            <div className="hero-intro-pillar">
+              <span className="hero-intro-pillar__label">Complete Execution</span>
+              <span className="hero-intro-pillar__val">18 Specialized Interior &amp; Renovation Trades</span>
+            </div>
+            <div className="hero-intro-pillar">
+              <span className="hero-intro-pillar__label">Vizianagaram Studio</span>
+              <span className="hero-intro-pillar__val">Dasannapet Main Rd, Andhra Pradesh 535002</span>
             </div>
           </div>
         </div>

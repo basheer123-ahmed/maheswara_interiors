@@ -12,7 +12,7 @@ export default function ServicesSection({ previewLimit = null }) {
   const visibleServices = isPreview ? filteredServices.slice(0, previewLimit) : filteredServices;
 
   return (
-    <section id="services" className="section">
+    <section id="services" className="section section--white">
       <div className="container">
         <div className="section-header-split">
           <div>
