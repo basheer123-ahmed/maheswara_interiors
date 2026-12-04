@@ -15,7 +15,7 @@ export default function AboutPage() {
         eyebrow="Maheswara Interiors · Vizianagaram"
         title="Crafting Functional, Stylish Residential Spaces"
         description="Complete residential interior design, custom modular woodwork, and 18 home improvement services coordinated under one roof."
-        backgroundImage="/images/about-studio.jpg"
+        backgroundImage="/images/service-tv-unit.jpg"
       />
 
       <AboutSection isDetailPage />

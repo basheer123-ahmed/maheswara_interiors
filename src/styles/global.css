@@ -1319,317 +1319,144 @@ button {
   transform: translate(2px, -2px);
 }
 
-/* About Section — Layered Architectural Editorial */
+/* About Section — Clean Luxury Editorial */
 .about-editorial {
   background: linear-gradient(180deg, #faf6ee 0%, var(--color-beige) 100%);
   border-bottom: 1px solid var(--color-border);
 }
 
-.about-grid {
+.about-luxury-grid {
   display: grid;
-  grid-template-columns: 0.96fr 1.18fr;
-  gap: 54px;
+  grid-template-columns: 1.02fr 1fr;
+  gap: 56px;
   align-items: center;
 }
 
-.about-visual {
+.about-luxury-visual {
   display: flex;
   flex-direction: column;
-  gap: 22px;
+  gap: 16px;
 }
 
-.about-collage {
-  position: relative;
-  padding-bottom: 24px;
-  padding-right: 22px;
-}
-
-.about-collage__offset {
-  position: absolute;
-  top: -10px;
-  left: -10px;
-  right: 34px;
-  bottom: 34px;
-  border: 1.5px solid rgba(181, 137, 61, 0.45);
-  border-radius: var(--radius-md);
-  pointer-events: none;
-}
-
-.about-collage__main {
-  position: relative;
+.about-luxury-frame {
   border-radius: var(--radius-md);
   overflow: hidden;
-  aspect-ratio: 4 / 4.2;
-  box-shadow: var(--shadow-elevated);
+  aspect-ratio: 4 / 3.4;
   background-color: var(--color-sand);
-  border: 2px solid var(--color-white);
+  box-shadow: var(--shadow-elevated);
+  border: 1px solid rgba(181, 137, 61, 0.35);
 }
 
-.about-visual__img {
+.about-luxury-img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 0.65s var(--transition-smooth);
+  transition: transform 0.7s var(--transition-smooth);
 }
 
-.about-collage:hover .about-visual__img {
+.about-luxury-frame:hover .about-luxury-img {
   transform: scale(1.03);
 }
 
-.about-collage__inset {
-  position: absolute;
-  right: 0;
-  bottom: 0;
-  width: 48%;
-  aspect-ratio: 16 / 10.5;
-  border-radius: var(--radius-md);
-  overflow: hidden;
-  border: 5px solid var(--color-cream);
-  box-shadow: var(--shadow-elevated);
-  background-color: var(--color-sand);
-}
-
-.about-collage__inset img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.about-studio-card {
-  background-color: var(--color-white);
-  padding: 18px 20px;
-  border-radius: var(--radius-md);
-  border: 1px solid rgba(181, 137, 61, 0.3);
-  border-left: 4px solid var(--color-gold);
-  box-shadow: var(--shadow-soft);
-  display: grid;
-  gap: 10px;
-}
-
-.about-studio-card__top {
+.about-luxury-meta {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 10px;
+  gap: 12px;
+  padding: 14px 18px;
+  border-radius: var(--radius-md);
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-soft);
 }
 
-.about-studio-card__eyebrow {
+.about-luxury-meta__loc {
   display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  font-size: 0.68rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--color-gold-dark);
-  margin-bottom: 2px;
-}
-
-.about-studio-card__name {
-  font-family: var(--font-serif);
-  font-size: 1.32rem;
-  font-weight: 700;
-  color: var(--color-charcoal);
-}
-
-.about-visual__phone-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 7px 13px;
-  border-radius: var(--radius-pill);
-  background-color: var(--color-navy);
-  color: var(--color-white);
-  font-size: 0.78rem;
-  font-weight: 600;
-  flex-shrink: 0;
-  transition: background-color 0.2s ease;
-}
-
-.about-visual__phone-pill:hover {
-  background-color: var(--color-gold-dark);
-}
-
-.about-visual__location {
-  display: flex;
   align-items: flex-start;
-  gap: 7px;
-  padding-top: 10px;
-  border-top: 1px solid var(--color-border);
-  font-size: 0.82rem;
+  gap: 8px;
+  font-size: 0.84rem;
   color: var(--color-ink-muted);
-  line-height: 1.45;
+  line-height: 1.4;
+  flex: 1;
+  min-width: 220px;
 }
 
-.about-visual__location svg {
+.about-luxury-meta__loc svg {
   color: var(--color-gold-dark);
   flex-shrink: 0;
   margin-top: 2px;
 }
 
-.about-visual__location:hover {
+.about-luxury-meta__loc:hover {
   color: var(--color-gold-dark);
 }
 
-.about-content__lead {
-  margin: 14px 0 22px;
-}
-
-.about-tabs {
+.about-luxury-meta__phone {
   display: inline-flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  margin-bottom: 22px;
-  padding: 5px;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 14px;
   border-radius: var(--radius-pill);
-  background-color: rgba(255, 255, 255, 0.84);
-  border: 1px solid var(--color-border);
-}
-
-.about-tab-btn {
-  padding: 8px 17px;
-  border-radius: var(--radius-pill);
-  font-size: 0.82rem;
-  font-weight: 600;
-  color: var(--color-ink-muted);
-  transition: all 0.2s ease;
-}
-
-.about-tab-btn:hover {
-  color: var(--color-charcoal);
-}
-
-.about-tab-btn--active {
   background-color: var(--color-navy);
   color: var(--color-white);
+  font-size: 0.82rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background-color 0.2s ease;
 }
 
-.about-bento-grid {
+.about-luxury-meta__phone:hover {
+  background-color: var(--color-gold-dark);
+}
+
+.about-luxury-lead {
+  margin: 14px 0 24px;
+}
+
+.about-hairline-list {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 14px;
-  margin-bottom: 26px;
+  margin-bottom: 28px;
+  border-top: 1px solid var(--color-border-strong);
 }
 
-.about-bento-card {
-  background-color: var(--color-white);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-md);
-  padding: 18px 18px 20px;
-  box-shadow: 0 6px 20px rgba(74, 61, 48, 0.04);
-  transition: transform 0.25s var(--transition-smooth), border-color 0.25s ease, box-shadow 0.25s ease;
-}
-
-.about-bento-card:hover {
-  transform: translateY(-3px);
-  border-color: var(--color-gold);
-  box-shadow: var(--shadow-card);
-}
-
-.about-bento-card--wide {
-  grid-column: 1 / -1;
-  background: linear-gradient(135deg, #fffdf9 0%, #f6eee0 100%);
-  border-color: rgba(181, 137, 61, 0.35);
-}
-
-.about-bento-card__head {
+.about-hairline-item {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 10px;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 14px 4px;
+  border-bottom: 1px solid var(--color-border);
+  transition: background-color 0.2s ease, padding-left 0.2s ease;
 }
 
-.about-bento-card__icon {
-  width: 28px;
-  height: 28px;
-  border-radius: 50%;
-  background-color: var(--color-beige);
-  color: var(--color-gold-dark);
-  display: grid;
-  place-items: center;
+.about-hairline-item:hover {
+  background-color: rgba(255, 253, 249, 0.55);
+  padding-left: 10px;
 }
 
-.about-bento-card__num {
+.about-hairline-item__num {
   font-family: var(--font-serif);
-  font-size: 1.15rem;
+  font-size: 1.25rem;
   font-weight: 700;
-  color: rgba(147, 107, 40, 0.55);
+  color: var(--color-gold-dark);
+  line-height: 1.2;
+  flex-shrink: 0;
+  padding-top: 2px;
 }
 
-.about-bento-card__title {
+.about-hairline-item__title {
   font-family: var(--font-serif);
-  font-size: 1.24rem;
+  font-size: 1.26rem;
   font-weight: 600;
   color: var(--color-charcoal);
-  margin-bottom: 5px;
+  margin-bottom: 2px;
   line-height: 1.2;
 }
 
-.about-bento-card__desc {
-  font-size: 0.85rem;
+.about-hairline-item__desc {
+  font-size: 0.87rem;
   color: var(--color-ink-muted);
   line-height: 1.55;
-}
-
-.about-scope-directory {
-  display: grid;
-  gap: 14px;
-  margin-bottom: 28px;
-}
-
-.about-scope-group {
-  background-color: var(--color-white);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-md);
-  padding: 16px 18px;
-}
-
-.about-scope-group__header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  font-size: 0.78rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--color-gold-dark);
-  margin-bottom: 10px;
-}
-
-.about-scope-pills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.about-scope-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 6px 12px;
-  border-radius: var(--radius-pill);
-  background-color: var(--color-cream);
-  border: 1px solid var(--color-border-strong);
-  font-size: 0.81rem;
-  font-weight: 500;
-  color: var(--color-charcoal);
-  transition: all 0.2s ease;
-}
-
-.about-scope-pill svg {
-  color: var(--color-whatsapp);
-  flex-shrink: 0;
-}
-
-.about-scope-pill:hover {
-  background-color: var(--color-gold);
-  border-color: var(--color-gold);
-  color: var(--color-white);
-}
-
-.about-scope-pill:hover svg {
-  color: var(--color-white);
 }
 
 .about-actions {
@@ -2742,7 +2569,7 @@ button {
   .hero-editorial__container,
   .why-studio__grid,
   .scope-builder,
-  .about-grid,
+  .about-luxury-grid,
   .contact-grid,
   .lightbox__dialog {
     grid-template-columns: 1fr;
