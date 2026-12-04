@@ -1,0 +1,397 @@
+export const BUSINESS_INFO = {
+  name: 'MAHESWARA INTERIORS',
+  shortName: 'Maheswara Interiors',
+  tagline: 'Transforming Spaces Into Refined, Functional Homes',
+  phoneDisplay: '93976 63999',
+  phoneHref: 'tel:+919397663999',
+  primaryWhatsappUrl: 'https://wa.link/wwokcf',
+  address: 'Dasannapet Main Rd, Jammu Narayana Puram Rural, Vizianagaram, Andhra Pradesh 535002',
+  mapsUrl:
+    'https://www.google.com/maps/search/?api=1&query=Dasannapet+Main+Rd,+Jammu+Narayana+Puram+Rural,+Vizianagaram,+Andhra+Pradesh+535002',
+  mapsEmbedUrl:
+    'https://maps.google.com/maps?q=Dasannapet+Main+Rd,+Jammu+Narayana+Puram+Rural,+Vizianagaram,+Andhra+Pradesh+535002&t=&z=15&ie=UTF8&iwloc=&output=embed',
+  emailPlaceholder: 'Enquire directly on phone or WhatsApp',
+};
+
+export const NAV_LINKS = [
+  { label: 'Home', to: '/' },
+  { label: 'About Us', to: '/about' },
+  { label: 'Services', to: '/services' },
+  { label: 'Our Projects', to: '/projects' },
+  { label: 'Contact Us', to: '/contact' },
+];
+
+export const SERVICE_CATEGORIES = [
+  { id: 'all', label: 'All Services' },
+  { id: 'woodwork', label: 'Woodwork & Cabinetry' },
+  { id: 'finishes', label: 'Walls, Glass & Ceilings' },
+  { id: 'technical', label: 'Civil, Utility & Renovation' },
+];
+
+export const SERVICES = [
+  {
+    id: 'modular-kitchens',
+    number: '01',
+    title: 'Modular Kitchens',
+    category: 'woodwork',
+    categoryLabel: 'Woodwork & Cabinetry',
+    description:
+      'Ergonomic L-shaped, U-shaped, parallel, and island kitchens crafted with durable cabinetry, soft-close hardware, and smart storage layouts.',
+    image: '/images/service-modular-kitchen.jpg',
+    whatsappUrl: 'https://wa.link/wwokcf',
+  },
+  {
+    id: 'tv-units',
+    number: '02',
+    title: 'TV Units',
+    category: 'woodwork',
+    categoryLabel: 'Woodwork & Cabinetry',
+    description:
+      'Custom entertainment walls combining fluted wood panelling, stone textures, concealed wiring, and floating storage consoles.',
+    image: '/images/service-tv-unit.jpg',
+    whatsappUrl: 'https://wa.link/s9dc05',
+  },
+  {
+    id: 'wardrobes',
+    number: '03',
+    title: 'Wardrobes',
+    category: 'woodwork',
+    categoryLabel: 'Woodwork & Cabinetry',
+    description:
+      'Floor-to-ceiling hinged and sliding wardrobes tailored with organized drawers, lofts, dressing niches, and refined finishes.',
+    image: '/images/service-wardrobes.jpg',
+    whatsappUrl: 'https://wa.link/iidgw3',
+  },
+  {
+    id: 'pooja-units',
+    number: '04',
+    title: 'Pooja Units',
+    category: 'woodwork',
+    categoryLabel: 'Woodwork & Cabinetry',
+    description:
+      'Serene mandir spaces featuring carved jaali work, warm backlit panels, brass accents, and neat bottom utility drawers.',
+    image: '/images/service-pooja-unit.jpg',
+    whatsappUrl: 'https://wa.link/27q2b0',
+  },
+  {
+    id: 'hall-partitions',
+    number: '05',
+    title: 'Hall Partitions',
+    category: 'woodwork',
+    categoryLabel: 'Woodwork & Cabinetry',
+    description:
+      'Architectural room dividers in vertical timber louvers, metal frames, and fluted glass that define living and dining zones.',
+    image: '/images/service-hall-partition.jpg',
+    whatsappUrl: 'https://wa.link/92z8wq',
+  },
+  {
+    id: 'crockery-units',
+    number: '06',
+    title: 'Crockery Units',
+    category: 'woodwork',
+    categoryLabel: 'Woodwork & Cabinetry',
+    description:
+      'Elegant dining display cabinets with glass shutters, warm internal shelf lighting, and spacious buffet storage below.',
+    image: '/images/service-crockery-unit.jpg',
+    whatsappUrl: 'https://wa.link/4r06l8',
+  },
+  {
+    id: 'wallpaper',
+    number: '07',
+    title: 'Wallpaper',
+    category: 'finishes',
+    categoryLabel: 'Walls, Glass & Ceilings',
+    description:
+      'Curated designer wallpapers, subtle linen textures, and accent wall installations that bring warmth and depth to living spaces.',
+    image: '/images/service-wallpaper.jpg',
+    whatsappUrl: 'https://wa.link/4wf8c2',
+  },
+  {
+    id: 'electrical-works',
+    number: '08',
+    title: 'Electrical Works',
+    category: 'technical',
+    categoryLabel: 'Civil, Utility & Renovation',
+    description:
+      'Complete concealed wiring, modular switchboards, ambient lighting circuits, and safe load distribution for modern homes.',
+    image: '/images/service-electrical.jpg',
+    whatsappUrl: 'https://wa.link/71ovhi',
+  },
+  {
+    id: 'blinds-wallpapers',
+    number: '09',
+    title: 'Blinds & Wallpapers',
+    category: 'finishes',
+    categoryLabel: 'Walls, Glass & Ceilings',
+    description:
+      'Coordinated window blinds, Roman shades, and custom wallcoverings designed to balance natural daylight and privacy.',
+    image: '/images/service-blinds-wallpapers.jpg',
+    whatsappUrl: 'https://wa.link/b1hm5l',
+  },
+  {
+    id: 'granite-tiles-works',
+    number: '10',
+    title: 'Granite & Tiles Works',
+    category: 'technical',
+    categoryLabel: 'Civil, Utility & Renovation',
+    description:
+      'Precision flooring, kitchen granite platforms, wall dado cladding, and seamless tile laying for kitchens, baths, and foyers.',
+    image: '/images/service-granite-tiles.jpg',
+    whatsappUrl: 'https://wa.link/g33vuv',
+  },
+  {
+    id: 'glass-works',
+    number: '11',
+    title: 'Glass Works',
+    category: 'finishes',
+    categoryLabel: 'Walls, Glass & Ceilings',
+    description:
+      'Toughened glass partitions, shower enclosures, balustrades, fluted glass shutters, and custom mirrors fitted with clean hardware.',
+    image: '/images/service-glass-works.jpg',
+    whatsappUrl: 'https://wa.link/zup6d6',
+  },
+  {
+    id: 'plumbing-works',
+    number: '12',
+    title: 'Plumbing Works',
+    category: 'technical',
+    categoryLabel: 'Civil, Utility & Renovation',
+    description:
+      'Reliable concealed piping, bathroom and kitchen fixture installations, sanitaryware fitting, and utility line upgrades.',
+    image: '/images/service-plumbing.jpg',
+    whatsappUrl: 'https://wa.link/nt7dde',
+  },
+  {
+    id: 'painting-works',
+    number: '13',
+    title: 'Painting Works',
+    category: 'finishes',
+    categoryLabel: 'Walls, Glass & Ceilings',
+    description:
+      'Smooth putty preparation, luxury emulsion finishes, textured feature walls, and crisp interior & exterior painting.',
+    image: '/images/service-painting.jpg',
+    whatsappUrl: 'https://wa.link/karajq',
+  },
+  {
+    id: 'upvc-windows',
+    number: '14',
+    title: 'UPVC Windows',
+    category: 'finishes',
+    categoryLabel: 'Walls, Glass & Ceilings',
+    description:
+      'Weather-sealed, sound-insulated sliding and casement UPVC window systems built for thermal comfort and low maintenance.',
+    image: '/images/service-upvc-windows.jpg',
+    whatsappUrl: 'https://wa.link/i43crk',
+  },
+  {
+    id: 'waterproofing-works',
+    number: '15',
+    title: 'Waterproofing Works',
+    category: 'technical',
+    categoryLabel: 'Civil, Utility & Renovation',
+    description:
+      'Protective damp-proofing and waterproofing treatments for terraces, bathrooms, balconies, and external walls.',
+    image: '/images/service-waterproofing.jpg',
+    whatsappUrl: 'https://wa.link/latxic',
+  },
+  {
+    id: 'false-ceilings',
+    number: '16',
+    title: 'False Ceilings',
+    category: 'finishes',
+    categoryLabel: 'Walls, Glass & Ceilings',
+    description:
+      'Architectural gypsum and POP ceiling designs with concealed cove illumination, recessed downlights, and clean lines.',
+    image: '/images/service-false-ceilings.jpg',
+    whatsappUrl: 'https://wa.link/wajwvb',
+  },
+  {
+    id: 'renovation-works',
+    number: '17',
+    title: 'Renovation Works',
+    category: 'technical',
+    categoryLabel: 'Civil, Utility & Renovation',
+    description:
+      'End-to-end residential remodelling, structural layout updates, flooring replacements, and complete home makeovers.',
+    image: '/images/service-renovation.jpg',
+    whatsappUrl: 'https://wa.link/8utnfx',
+  },
+  {
+    id: 'aluminium-fabrication',
+    number: '18',
+    title: 'Aluminium Fabrication',
+    category: 'finishes',
+    categoryLabel: 'Walls, Glass & Ceilings',
+    description:
+      'Slim-profile anodized aluminium sliding doors, glass partitions, utility enclosures, and durable custom architectural frames.',
+    image: '/images/service-aluminium-fabrication.jpg',
+    whatsappUrl: 'https://wa.link/or7jet',
+  },
+];
+
+export const GALLERY_CATEGORIES = [
+  { id: 'all', label: 'All Projects' },
+  { id: 'kitchens', label: 'Modular Kitchens' },
+  { id: 'living', label: 'Living & TV Units' },
+  { id: 'bedrooms', label: 'Bedrooms & Wardrobes' },
+  { id: 'pooja', label: 'Pooja Room' },
+  { id: 'ceilings', label: 'Ceilings & Lighting' },
+  { id: 'partitions', label: 'Partitions & Dining' },
+];
+
+export const GALLERY_PROJECTS = [
+  {
+    id: 'proj-kitchen',
+    title: 'Warm Cashmere & Quartz Modular Kitchen',
+    category: 'kitchens',
+    categoryLabel: 'Modular Kitchens',
+    scope: 'Island Cabinetry · Quartz Countertop · Under-Cabinet Lighting',
+    description:
+      'A spacious modular kitchen combining matte cashmere finishes, veined stone surfaces, and ergonomic tall-unit storage.',
+    image: '/images/gallery-kitchen.jpg',
+    whatsappUrl: 'https://wa.link/wwokcf',
+  },
+  {
+    id: 'proj-living-tv',
+    title: 'Bookmatched Marble & Fluted Walnut TV Wall',
+    category: 'living',
+    categoryLabel: 'Living & TV Units',
+    scope: 'Living Room · Custom TV Console · Warm Backlighting',
+    description:
+      'A refined focal wall blending natural stone veining with vertical timber slats and concealed warm ambient illumination.',
+    image: '/images/gallery-living-tv.jpg',
+    whatsappUrl: 'https://wa.link/s9dc05',
+  },
+  {
+    id: 'proj-bedroom',
+    title: 'Champagne Glass & Oak Master Suite Wardrobe',
+    category: 'bedrooms',
+    categoryLabel: 'Bedrooms & Wardrobes',
+    scope: 'Master Bedroom · Glass Profile Wardrobe · Wall Panelling',
+    description:
+      'Full-height tinted glass wardrobe framed in brushed champagne aluminium, paired with soft neutral upholstery and oak accents.',
+    image: '/images/gallery-bedroom-wardrobe.jpg',
+    whatsappUrl: 'https://wa.link/iidgw3',
+  },
+  {
+    id: 'proj-pooja',
+    title: 'Backlit Jaali & Teak Wood Pooja Sanctuary',
+    category: 'pooja',
+    categoryLabel: 'Pooja Room',
+    scope: 'Pooja Unit · Carved Backlit Panel · Storage Base',
+    description:
+      'A tranquil mandir corner crafted with intricate backlit lattice work, warm teak cabinetry, and traditional brass detailing.',
+    image: '/images/gallery-pooja.jpg',
+    whatsappUrl: 'https://wa.link/27q2b0',
+  },
+  {
+    id: 'proj-ceiling',
+    title: 'Layered Gypsum False Ceiling & Cove Illumination',
+    category: 'ceilings',
+    categoryLabel: 'Ceilings & Lighting',
+    scope: 'False Ceiling · Cove LEDs · Architectural Pendant',
+    description:
+      'Balanced ambient and task lighting layered across a clean stepped false ceiling to elevate open living and dining spaces.',
+    image: '/images/gallery-ceiling-lighting.jpg',
+    whatsappUrl: 'https://wa.link/wajwvb',
+  },
+  {
+    id: 'proj-partition',
+    title: 'Fluted Timber & Brass Dining Hall Partition',
+    category: 'partitions',
+    categoryLabel: 'Partitions & Dining',
+    scope: 'Hall Partition · Dining Zone · Custom Woodwork',
+    description:
+      'An airy architectural divider using slender wooden slats and brushed brass detailing to separate foyer and dining spaces.',
+    image: '/images/gallery-partition-dining.jpg',
+    whatsappUrl: 'https://wa.link/92z8wq',
+  },
+];
+
+export const ABOUT_HIGHLIGHTS = [
+  {
+    title: 'Modern Interior Design Solutions',
+    description:
+      'Thoughtfully planned residential concepts that unite clean aesthetics, timeless materials, and everyday practicality.',
+  },
+  {
+    title: 'Residential Interior Projects',
+    description:
+      'Tailored interiors for apartments, independent houses, and villas designed around how your family lives and gathers.',
+  },
+  {
+    title: 'Functional & Stylish Spaces',
+    description:
+      'Smart storage, balanced lighting, and cohesive colour palettes that maximize space without visual clutter.',
+  },
+  {
+    title: 'Attention to Detail',
+    description:
+      'Crisp joinery, aligned finishes, concealed services, and careful material selection across every corner.',
+  },
+  {
+    title: 'Complete Interior & Renovation Services',
+    description:
+      'From modular woodwork and false ceilings to electrical, plumbing, tiling, painting, and full home renovations.',
+  },
+];
+
+export const WHY_CHOOSE_PILLARS = [
+  {
+    number: '01',
+    title: 'Complete Interior Solutions',
+    description:
+      'Everything from concept planning and modular woodwork to electrical, plumbing, tiling, glass, and painting coordinated seamlessly.',
+  },
+  {
+    number: '02',
+    title: 'Modern and Functional Designs',
+    description:
+      'Layouts engineered for effortless daily movement, generous storage, natural light, and lasting visual appeal.',
+  },
+  {
+    number: '03',
+    title: 'Quality-Focused Work',
+    description:
+      'Dependable hardware, durable core materials, neat edge finishes, and disciplined workmanship at every stage.',
+  },
+  {
+    number: '04',
+    title: 'Multiple Home Improvement Services',
+    description:
+      'Eighteen specialized interior and renovation trades available under one roof, eliminating the hassle of managing separate contractors.',
+  },
+  {
+    number: '05',
+    title: 'Customer-Focused Approach',
+    description:
+      'Direct communication, tailored recommendations for your budget and space, and responsive support from first enquiry to handover.',
+  },
+];
+
+export const DESIGN_PROCESS = [
+  {
+    step: '01',
+    title: 'Consultation & Requirement Study',
+    description:
+      'We listen closely to how you use every room, understand your aesthetic preferences, and evaluate site measurements.',
+  },
+  {
+    step: '02',
+    title: 'Layout Planning & Material Selection',
+    description:
+      'Thoughtful space planning paired with durable laminates, hardware, stone, lighting, and colour palettes suited to your home.',
+  },
+  {
+    step: '03',
+    title: 'Coordinated Execution',
+    description:
+      'Modular woodwork, electrical, plumbing, ceiling, glass, tiling, and painting carried out with careful attention to detail.',
+  },
+  {
+    step: '04',
+    title: 'Final Finishing & Handover',
+    description:
+      'Detailed walkthroughs, hardware alignment checks, and clean finishing so your space is ready to live in comfortably.',
+  },
+];
