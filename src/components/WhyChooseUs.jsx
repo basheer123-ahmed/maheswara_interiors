@@ -24,7 +24,7 @@ const PILLAR_MEDIA = [
   },
   {
     icon: Compass,
-    image: '/images/hero-living.jpg',
+    image: '/images/service-tv-unit.jpg',
     tag: 'Smart Space Planning',
     highlights: [
       'Ergonomic kitchen & wardrobe storage layouts',
