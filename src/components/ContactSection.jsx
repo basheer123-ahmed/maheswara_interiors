@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { CheckCircle2, ExternalLink, MapPin, MessageCircle, Phone, Send } from 'lucide-react';
-import { BUSINESS_INFO, SERVICES } from '../data/interiorData';
+import { BUSINESS_INFO, SERVICES, buildWhatsappUrl } from '../data/interiorData';
 
 export default function ContactSection() {
   const [formData, setFormData] = useState({
@@ -12,8 +12,9 @@ export default function ContactSection() {
   const [errors, setErrors] = useState({});
   const [submitted, setSubmitted] = useState(false);
 
-  const selectedServiceObj = SERVICES.find((item) => item.title === formData.service);
-  const activeWhatsappLink = selectedServiceObj ? selectedServiceObj.whatsappUrl : BUSINESS_INFO.primaryWhatsappUrl;
+  const activeWhatsappLink = buildWhatsappUrl(
+    `Hello Maheswara Interiors,\nName: ${formData.name || 'Customer'}\nPhone: ${formData.phone || 'N/A'}\nService: ${formData.service}\nMessage: ${formData.message || 'Interested in your interior services.'}`
+  );
 
   const handleChange = (event) => {
     const { name, value } = event.target;

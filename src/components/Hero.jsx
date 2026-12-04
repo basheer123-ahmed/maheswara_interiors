@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, ArrowUpRight, ChevronLeft, ChevronRight, MessageCircle, Phone, Sparkles } from 'lucide-react';
-import { BUSINESS_INFO } from '../data/interiorData';
+import { BUSINESS_INFO, buildWhatsappUrl } from '../data/interiorData';
 
 const HERO_ROOMS = [
   {
@@ -10,7 +10,7 @@ const HERO_ROOMS = [
     tag: 'Sacred Craft',
     caption: 'Backlit Jaali & Teak Wood Mandir Sanctuary',
     image: '/images/gallery-pooja.jpg',
-    whatsappUrl: 'https://wa.link/27q2b0',
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Pooja Room designs.'),
   },
   {
     id: 'living',
@@ -18,7 +18,7 @@ const HERO_ROOMS = [
     tag: 'Signature Interiors',
     caption: 'Warm Timber Panelling & Contemporary Living',
     image: '/images/hero-living.jpg',
-    whatsappUrl: 'https://wa.link/wwokcf',
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Living Room interiors.'),
   },
   {
     id: 'kitchen',
@@ -26,7 +26,7 @@ const HERO_ROOMS = [
     tag: 'Custom Cabinetry',
     caption: 'Cashmere Matte & Veined Quartz Kitchen',
     image: '/images/gallery-kitchen.jpg',
-    whatsappUrl: 'https://wa.link/wwokcf',
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Modular Kitchens.'),
   },
   {
     id: 'bedroom',
@@ -34,7 +34,7 @@ const HERO_ROOMS = [
     tag: 'Private Suites',
     caption: 'Full-Height Glass & Champagne Profile Wardrobes',
     image: '/images/gallery-bedroom-wardrobe.jpg',
-    whatsappUrl: 'https://wa.link/iidgw3',
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Wardrobes & Bedrooms.'),
   },
 ];
 

@@ -1,10 +1,18 @@
+const CLIENT_WHATSAPP_NUMBER = '919397663999';
+
+export function buildWhatsappUrl(message) {
+  return `https://wa.me/${CLIENT_WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+}
+
 export const BUSINESS_INFO = {
   name: 'MAHESWARA INTERIORS',
   shortName: 'Maheswara Interiors',
   tagline: 'Transforming Spaces Into Refined, Functional Homes',
   phoneDisplay: '93976 63999',
   phoneHref: 'tel:+919397663999',
-  primaryWhatsappUrl: 'https://wa.link/wwokcf',
+  primaryWhatsappUrl: buildWhatsappUrl(
+    'Hello Maheswara Interiors, I would like to enquire about interior design services.'
+  ),
   address: 'Dasannapet Main Rd, Jammu Narayana Puram Rural, Vizianagaram, Andhra Pradesh 535002',
   mapsUrl:
     'https://www.google.com/maps/search/?api=1&query=Dasannapet+Main+Rd,+Jammu+Narayana+Puram+Rural,+Vizianagaram,+Andhra+Pradesh+535002',
@@ -38,7 +46,7 @@ export const SERVICES = [
     description:
       'Ergonomic L-shaped, U-shaped, parallel, and island kitchens crafted with durable cabinetry, soft-close hardware, and smart storage layouts.',
     image: '/images/service-modular-kitchen.jpg',
-    whatsappUrl: 'https://wa.link/wwokcf',
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Modular Kitchens.'),
   },
   {
     id: 'tv-units',
@@ -49,7 +57,7 @@ export const SERVICES = [
     description:
       'Custom entertainment walls combining fluted wood panelling, stone textures, concealed wiring, and floating storage consoles.',
     image: '/images/service-tv-unit.jpg',
-    whatsappUrl: 'https://wa.link/s9dc05',
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about TV Units.'),
   },
   {
     id: 'wardrobes',
@@ -60,7 +68,7 @@ export const SERVICES = [
     description:
       'Floor-to-ceiling hinged and sliding wardrobes tailored with organized drawers, lofts, dressing niches, and refined finishes.',
     image: '/images/service-wardrobes.jpg',
-    whatsappUrl: 'https://wa.link/iidgw3',
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Wardrobes.'),
   },
   {
     id: 'pooja-units',
@@ -71,7 +79,7 @@ export const SERVICES = [
     description:
       'Serene mandir spaces featuring carved jaali work, warm backlit panels, brass accents, and neat bottom utility drawers.',
     image: '/images/service-pooja-unit.jpg',
-    whatsappUrl: 'https://wa.link/27q2b0',
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Pooja Units.'),
   },
   {
     id: 'hall-partitions',
@@ -82,7 +90,7 @@ export const SERVICES = [
     description:
       'Architectural room dividers in vertical timber louvers, metal frames, and fluted glass that define living and dining zones.',
     image: '/images/service-hall-partition.jpg',
-    whatsappUrl: 'https://wa.link/92z8wq',
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Hall Partitions.'),
   },
   {
     id: 'crockery-units',
@@ -93,7 +101,7 @@ export const SERVICES = [
     description:
       'Elegant dining display cabinets with glass shutters, warm internal shelf lighting, and spacious buffet storage below.',
     image: '/images/service-crockery-unit.jpg',
-    whatsappUrl: 'https://wa.link/4r06l8',
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Crockery Units.'),
   },
   {
     id: 'wallpaper',
@@ -104,7 +112,7 @@ export const SERVICES = [
     description:
       'Curated designer wallpapers, subtle linen textures, and accent wall installations that bring warmth and depth to living spaces.',
     image: '/images/service-wallpaper.jpg',
-    whatsappUrl: 'https://wa.link/4wf8c2',
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Wallpaper.'),
   },
   {
     id: 'electrical-works',
@@ -115,7 +123,7 @@ export const SERVICES = [
     description:
       'Complete concealed wiring, modular switchboards, ambient lighting circuits, and safe load distribution for modern homes.',
     image: '/images/service-electrical.jpg',
-    whatsappUrl: 'https://wa.link/71ovhi',
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Electrical Works.'),
   },
   {
     id: 'blinds-wallpapers',
@@ -126,7 +134,7 @@ export const SERVICES = [
     description:
       'Coordinated window blinds, Roman shades, and custom wallcoverings designed to balance natural daylight and privacy.',
     image: '/images/service-blinds-wallpapers.jpg',
-    whatsappUrl: 'https://wa.link/b1hm5l',
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Blinds & Wallpapers.'),
   },
   {
     id: 'granite-tiles-works',
@@ -137,7 +145,7 @@ export const SERVICES = [
     description:
       'Precision flooring, kitchen granite platforms, wall dado cladding, and seamless tile laying for kitchens, baths, and foyers.',
     image: '/images/service-granite-tiles.jpg',
-    whatsappUrl: 'https://wa.link/g33vuv',
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Granite & Tiles Works.'),
   },
   {
     id: 'glass-works',
@@ -148,7 +156,7 @@ export const SERVICES = [
     description:
       'Toughened glass partitions, shower enclosures, balustrades, fluted glass shutters, and custom mirrors fitted with clean hardware.',
     image: '/images/service-glass-works.jpg',
-    whatsappUrl: 'https://wa.link/zup6d6',
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Glass Works.'),
   },
   {
     id: 'plumbing-works',
@@ -159,7 +167,7 @@ export const SERVICES = [
     description:
       'Reliable concealed piping, bathroom and kitchen fixture installations, sanitaryware fitting, and utility line upgrades.',
     image: '/images/service-plumbing.jpg',
-    whatsappUrl: 'https://wa.link/nt7dde',
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Plumbing Works.'),
   },
   {
     id: 'painting-works',
@@ -170,7 +178,7 @@ export const SERVICES = [
     description:
       'Smooth putty preparation, luxury emulsion finishes, textured feature walls, and crisp interior & exterior painting.',
     image: '/images/service-painting.jpg',
-    whatsappUrl: 'https://wa.link/karajq',
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Painting Works.'),
   },
   {
     id: 'upvc-windows',
@@ -181,7 +189,7 @@ export const SERVICES = [
     description:
       'Weather-sealed, sound-insulated sliding and casement UPVC window systems built for thermal comfort and low maintenance.',
     image: '/images/service-upvc-windows.jpg',
-    whatsappUrl: 'https://wa.link/i43crk',
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about UPVC Windows.'),
   },
   {
     id: 'waterproofing-works',
@@ -192,7 +200,7 @@ export const SERVICES = [
     description:
       'Protective damp-proofing and waterproofing treatments for terraces, bathrooms, balconies, and external walls.',
     image: '/images/service-waterproofing.jpg',
-    whatsappUrl: 'https://wa.link/latxic',
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Waterproofing Works.'),
   },
   {
     id: 'false-ceilings',
@@ -203,7 +211,7 @@ export const SERVICES = [
     description:
       'Architectural gypsum and POP ceiling designs with concealed cove illumination, recessed downlights, and clean lines.',
     image: '/images/service-false-ceilings.jpg',
-    whatsappUrl: 'https://wa.link/wajwvb',
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about False Ceilings.'),
   },
   {
     id: 'renovation-works',
@@ -214,7 +222,7 @@ export const SERVICES = [
     description:
       'End-to-end residential remodelling, structural layout updates, flooring replacements, and complete home makeovers.',
     image: '/images/service-renovation.jpg',
-    whatsappUrl: 'https://wa.link/8utnfx',
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Renovation Works.'),
   },
   {
     id: 'aluminium-fabrication',
@@ -225,7 +233,7 @@ export const SERVICES = [
     description:
       'Slim-profile anodized aluminium sliding doors, glass partitions, utility enclosures, and durable custom architectural frames.',
     image: '/images/service-aluminium-fabrication.jpg',
-    whatsappUrl: 'https://wa.link/or7jet',
+    whatsappUrl: buildWhatsappUrl('Hello Maheswara Interiors, I would like to enquire about Aluminium Fabrication.'),
   },
 ];
 
@@ -249,7 +257,9 @@ export const GALLERY_PROJECTS = [
     description:
       'A spacious modular kitchen combining matte cashmere finishes, veined stone surfaces, and ergonomic tall-unit storage.',
     image: '/images/gallery-kitchen.jpg',
-    whatsappUrl: 'https://wa.link/wwokcf',
+    whatsappUrl: buildWhatsappUrl(
+      'Hello Maheswara Interiors, I would like to enquire about the Warm Cashmere & Quartz Modular Kitchen project.'
+    ),
   },
   {
     id: 'proj-living-tv',
@@ -260,7 +270,9 @@ export const GALLERY_PROJECTS = [
     description:
       'A refined focal wall blending natural stone veining with vertical timber slats and concealed warm ambient illumination.',
     image: '/images/gallery-living-tv.jpg',
-    whatsappUrl: 'https://wa.link/s9dc05',
+    whatsappUrl: buildWhatsappUrl(
+      'Hello Maheswara Interiors, I would like to enquire about the Living Room & TV Wall project.'
+    ),
   },
   {
     id: 'proj-bedroom',
@@ -271,7 +283,9 @@ export const GALLERY_PROJECTS = [
     description:
       'Full-height tinted glass wardrobe framed in brushed champagne aluminium, paired with soft neutral upholstery and oak accents.',
     image: '/images/gallery-bedroom-wardrobe.jpg',
-    whatsappUrl: 'https://wa.link/iidgw3',
+    whatsappUrl: buildWhatsappUrl(
+      'Hello Maheswara Interiors, I would like to enquire about the Master Bedroom & Wardrobe project.'
+    ),
   },
   {
     id: 'proj-pooja',
@@ -282,7 +296,9 @@ export const GALLERY_PROJECTS = [
     description:
       'A tranquil mandir corner crafted with intricate backlit lattice work, warm teak cabinetry, and traditional brass detailing.',
     image: '/images/gallery-pooja.jpg',
-    whatsappUrl: 'https://wa.link/27q2b0',
+    whatsappUrl: buildWhatsappUrl(
+      'Hello Maheswara Interiors, I would like to enquire about the Backlit Jaali & Teak Wood Pooja Sanctuary project.'
+    ),
   },
   {
     id: 'proj-ceiling',
@@ -293,7 +309,9 @@ export const GALLERY_PROJECTS = [
     description:
       'Balanced ambient and task lighting layered across a clean stepped false ceiling to elevate open living and dining spaces.',
     image: '/images/gallery-ceiling-lighting.jpg',
-    whatsappUrl: 'https://wa.link/wajwvb',
+    whatsappUrl: buildWhatsappUrl(
+      'Hello Maheswara Interiors, I would like to enquire about the False Ceiling & Cove Illumination project.'
+    ),
   },
   {
     id: 'proj-partition',
@@ -304,7 +322,9 @@ export const GALLERY_PROJECTS = [
     description:
       'An airy architectural divider using slender wooden slats and brushed brass detailing to separate foyer and dining spaces.',
     image: '/images/gallery-partition-dining.jpg',
-    whatsappUrl: 'https://wa.link/92z8wq',
+    whatsappUrl: buildWhatsappUrl(
+      'Hello Maheswara Interiors, I would like to enquire about the Dining Hall Partition project.'
+    ),
   },
 ];
 
