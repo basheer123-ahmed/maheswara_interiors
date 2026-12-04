@@ -14,6 +14,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 import { BUSINESS_INFO, SERVICES, buildWhatsappUrl } from '../data/interiorData';
+import TrendingDiscoverSection from './TrendingDiscoverSection';
 
 const HERO_ROOMS = [
   {
@@ -51,33 +52,6 @@ const HERO_ROOMS = [
 ];
 
 const MARQUEE_DISCIPLINES = SERVICES.map((service) => service.title);
-
-const FEATURED_SHOWCASE = [
-  {
-    tag: 'Signature Cabinetry',
-    title: 'Modular Kitchens',
-    subtitle: 'Ergonomic layouts, soft-close hardware & quartz finishes.',
-    image: '/images/service-modular-kitchen.jpg',
-    to: '/projects',
-    featured: true,
-  },
-  {
-    tag: 'Living Aesthetics',
-    title: 'Living & TV Units',
-    subtitle: 'Fluted timber, stone backdrops & warm concealed lighting.',
-    image: '/images/service-tv-unit.jpg',
-    to: '/projects',
-    featured: false,
-  },
-  {
-    tag: 'Architectural Ceilings',
-    title: 'Ceilings & Cove Lighting',
-    subtitle: 'Layered gypsum ceilings that transform evening ambiance.',
-    image: '/images/gallery-ceiling-lighting.jpg',
-    to: '/projects',
-    featured: false,
-  },
-];
 
 const QUICK_SPACES = [
   {
@@ -365,46 +339,7 @@ export default function Hero() {
         </div>
       </section>
 
-      <section className="featured-strip" aria-label="Featured Interior Spaces">
-        <div className="container">
-          <div className="featured-strip__header">
-            <div>
-              <span className="eyebrow">Curated Spaces</span>
-              <h2 className="section-heading">Crafted for Everyday Living</h2>
-            </div>
-
-            <Link to="/projects" className="btn btn--outline-dark">
-              <span>Explore Project Gallery</span>
-              <ArrowRight size={15} />
-            </Link>
-          </div>
-
-          <div className="editorial-showcase-grid">
-            {FEATURED_SHOWCASE.map((item) => (
-              <Link
-                key={item.title}
-                to={item.to}
-                className={`editorial-card ${item.featured ? 'editorial-card--large' : ''}`}
-              >
-                <div className="editorial-card__media">
-                  <img src={item.image} alt={item.title} className="editorial-card__img" loading="lazy" />
-                  <div className="editorial-card__scrim" />
-                </div>
-                <div className="editorial-card__overlay">
-                  <div>
-                    <div className="editorial-card__tag">{item.tag}</div>
-                    <h3 className="editorial-card__title">{item.title}</h3>
-                    <p className="editorial-card__sub">{item.subtitle}</p>
-                  </div>
-                  <span className="editorial-card__arrow" aria-hidden="true">
-                    <ArrowUpRight size={18} />
-                  </span>
-                </div>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
+      <TrendingDiscoverSection />
     </>
   );
 }
