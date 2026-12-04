@@ -89,6 +89,7 @@ const FEATURED_SHOWCASE = [
 export default function Hero() {
   const [activeRoomIndex, setActiveRoomIndex] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
+  const [touchStartX, setTouchStartX] = useState(null);
 
   useEffect(() => {
     if (isPaused) return undefined;
@@ -99,12 +100,31 @@ export default function Hero() {
     return () => window.clearTimeout(timer);
   }, [isPaused, activeRoomIndex]);
 
+  const handleTouchStart = (event) => {
+    setTouchStartX(event.touches[0].clientX);
+    setIsPaused(true);
+  };
+
+  const handleTouchEnd = (event) => {
+    if (touchStartX === null) return;
+    const deltaX = event.changedTouches[0].clientX - touchStartX;
+    if (deltaX > 45) {
+      setActiveRoomIndex((prev) => (prev - 1 + HERO_ROOMS.length) % HERO_ROOMS.length);
+    } else if (deltaX < -45) {
+      setActiveRoomIndex((prev) => (prev + 1) % HERO_ROOMS.length);
+    }
+    setTouchStartX(null);
+    setIsPaused(false);
+  };
+
   return (
     <>
       <section
         className="hero-full"
         onMouseEnter={() => setIsPaused(true)}
         onMouseLeave={() => setIsPaused(false)}
+        onTouchStart={handleTouchStart}
+        onTouchEnd={handleTouchEnd}
       >
         {/* Full-Window Horizontal Sliding HD Images */}
         <div className="hero-full__slider" aria-hidden="true">

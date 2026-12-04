@@ -10,8 +10,8 @@ export default function FloatingWhatsApp() {
       className="floating-whatsapp"
       aria-label="Chat with Maheswara Interiors on WhatsApp"
     >
-      <MessageCircle size={20} />
-      <span>WhatsApp Enquiry</span>
+      <MessageCircle size={22} />
+      <span className="floating-whatsapp__label">WhatsApp Enquiry</span>
     </a>
   );
 }

@@ -554,8 +554,7 @@ button {
 .hero-full {
   position: relative;
   width: 100%;
-  min-height: calc(100vh - 114px);
-  max-height: 760px;
+  height: clamp(480px, 74vh, 700px);
   display: flex;
   align-items: center;
   overflow: hidden;

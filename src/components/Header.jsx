@@ -30,7 +30,9 @@ export default function Header() {
         <div className="container top-bar__inner">
           <ShieldCheck size={14} className="top-bar__icon" aria-hidden="true" />
           <span className="top-bar__text">
-            Complete Home Interiors &amp; Renovations &bull; Dasannapet Main Rd, Vizianagaram &bull;{' '}
+            Complete Home Interiors{' '}
+            <span className="top-bar__hide-mobile">&amp; Renovations &bull; Dasannapet Main Rd</span> &bull;
+            Vizianagaram &bull;{' '}
             <a href={BUSINESS_INFO.phoneHref} className="top-bar__link">
               Call {BUSINESS_INFO.phoneDisplay}
             </a>
