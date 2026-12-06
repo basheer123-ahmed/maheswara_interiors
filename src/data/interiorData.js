@@ -430,3 +430,42 @@ export const DESIGN_PROCESS = [
       'Detailed walkthroughs, hardware alignment checks, and clean finishing so your space is ready to live in comfortably.',
   },
 ];
+
+export const HOME_FAQS = [
+  {
+    id: 'faq-services',
+    question: 'What interior and home improvement services does Maheswara Interiors offer?',
+    answer:
+      'We provide 18 specialized services under one roof — starting from modular kitchens, wardrobes, TV units, pooja units, crockery units, and hall partitions to false ceilings, painting, wallpaper, blinds, glass works, UPVC windows, aluminium fabrication, granite & tiles, electrical, plumbing, waterproofing, and complete home renovations.',
+  },
+  {
+    id: 'faq-location',
+    question: 'Where is your studio located and which areas do you serve?',
+    answer:
+      'Our studio is located at Dasannapet Main Rd, Jammu Narayana Puram Rural, Vizianagaram, Andhra Pradesh 535002. We serve homeowners across Vizianagaram — including Dasannapet, Jammu Narayana Puram Rural, Cantonment, Poolbagh, Kothapeta, Nellimarla, and surrounding areas.',
+  },
+  {
+    id: 'faq-single-vs-full',
+    question: 'Can I book a single room or individual service instead of a full-home package?',
+    answer:
+      'Yes. Whether you need only a modular kitchen, custom wardrobes, a backlit pooja unit, false ceiling work, UPVC windows, or a complete 2 BHK / 3 BHK / villa interior transformation, you can enquire for individual services or full turnkey execution.',
+  },
+  {
+    id: 'faq-estimate',
+    question: 'How do I get a room-wise cost estimate for my home?',
+    answer:
+      'Use our interactive Estimator or Scope Planner right on the home page to select your home size (1–4 BHK or Villa), finish tier (Economy, Premium, or Luxury), and required rooms, or message us directly on WhatsApp at 93976 63999 with your floor plan or site measurements.',
+  },
+  {
+    id: 'faq-process',
+    question: 'How does your interior design and execution process work?',
+    answer:
+      'We follow a clear 4-step workflow: (1) Consultation & site measurement study, (2) Layout planning & material/finish selection, (3) Coordinated execution across woodwork, ceilings, electrical, plumbing, tiling, glass & painting, and (4) Final alignment walkthrough and clean handover.',
+  },
+  {
+    id: 'faq-renovation',
+    question: 'Do you handle civil, electrical, plumbing, and waterproofing works along with woodwork?',
+    answer:
+      'Yes. Unlike studios that only handle carpentry, our team coordinates granite & tile works, concealed electrical wiring, plumbing fixtures, terrace/bathroom waterproofing, painting, and complete residential renovations alongside custom modular woodwork.',
+  },
+];
