@@ -40,12 +40,12 @@ export default function ProjectGallery() {
       <div className="container">
         <div className="section-header-split">
           <div>
-            <span className="eyebrow">Our Projects</span>
-            <h2 className="section-heading">Interior Portfolio &amp; Signature Spaces</h2>
+            <span className="eyebrow">Our Projects &middot; Vizianagaram</span>
+            <h2 className="section-heading">Vizianagaram Interior Portfolio &amp; Signature Spaces</h2>
           </div>
           <p className="section-lead">
             Explore modular kitchens, living room TV units, bespoke wardrobes, pooja rooms, false ceilings, and hall
-            partitions. Click any photograph to inspect it in full detail.
+            partitions crafted across Vizianagaram, Andhra Pradesh. Click any photograph to inspect it in full detail.
           </p>
         </div>
 
@@ -82,7 +82,7 @@ export default function ProjectGallery() {
               >
                 <img
                   src={project.image}
-                  alt={`${project.title} — ${project.categoryLabel}`}
+                  alt={`${project.title} in Vizianagaram — ${project.categoryLabel}`}
                   className="gallery-card__img"
                   loading="lazy"
                 />

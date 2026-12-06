@@ -24,12 +24,12 @@ export default function AboutPage() {
         <div className="container">
           <div className="section-header-split">
             <div>
-              <span className="eyebrow">How We Work</span>
-              <h2 className="section-heading">From First Conversation to Clean Handover</h2>
+              <span className="eyebrow">How We Work &middot; Vizianagaram</span>
+              <h2 className="section-heading">From First Consultation to Clean Handover</h2>
             </div>
             <p className="section-lead">
-              Every project is planned around practical layout flow, durable materials, and coordinated trades under
-              one roof.
+              Every Vizianagaram project is planned around practical layout flow, durable materials, and all 18
+              coordinated trades under one roof.
             </p>
           </div>
 

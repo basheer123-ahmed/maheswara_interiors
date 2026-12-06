@@ -23,6 +23,11 @@ const ROUTE_SEO = {
     description:
       'Explore completed residential interior projects by Maheswara Interiors in Vizianagaram: modular kitchens, living room TV walls, bespoke wardrobes, pooja rooms & false ceilings.',
   },
+  '/blogs': {
+    title: 'Interior Design Blogs & Guides | MAHESWARA INTERIORS Vizianagaram',
+    description:
+      'Read interior design and home renovation guides from Maheswara Interiors in Vizianagaram: modular kitchens, wardrobes, pooja units, false ceilings, UPVC windows & budgeting.',
+  },
   '/contact': {
     title: 'Contact & Studio Location | MAHESWARA INTERIORS Vizianagaram (535002)',
     description:

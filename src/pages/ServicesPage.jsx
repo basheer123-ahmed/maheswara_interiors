@@ -7,9 +7,9 @@ export default function ServicesPage() {
     <>
       <PageBanner
         currentPage="Services"
-        eyebrow="18 Specialized Services"
-        title="Complete Interior & Home Improvement Services"
-        description="From modular kitchens, TV units, and wardrobes to ceilings, electrical, plumbing, granite, glass, and full renovations."
+        eyebrow="18 Specialized Services · Vizianagaram"
+        title="Complete Interior & Home Improvement Services in Vizianagaram"
+        description="From modular kitchens, wardrobes, TV units, and pooja rooms to ceilings, electrical, plumbing, granite, glass, and full renovations from our Dasannapet Main Rd studio."
         backgroundImage="/images/service-modular-kitchen.jpg"
       />
       <ServicesSection />

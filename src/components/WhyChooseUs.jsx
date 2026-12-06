@@ -112,7 +112,7 @@ export default function WhyChooseUs() {
     selectedScopes.length > 0 ? selectedScopes.join(', ') : 'Complete Home Interiors';
 
   const quoteWhatsappUrl = buildWhatsappUrl(
-    `Hello Maheswara Interiors, I am planning interiors for a ${homeType} (${currentMood.name} finish preference). Services needed: ${scopeSummary}.`
+    `Hello Maheswara Interiors, I am planning interiors for a ${homeType} in Vizianagaram (${currentMood.name} finish preference). Services needed: ${scopeSummary}.`
   );
 
   return (
@@ -125,12 +125,12 @@ export default function WhyChooseUs() {
       <div className="container">
         <div className="section-header-split">
           <div>
-            <span className="eyebrow">Why Choose Us</span>
-            <h2 className="section-heading">Designed With Care, Built for Real Life</h2>
+            <span className="eyebrow">Why Choose Us &middot; Vizianagaram</span>
+            <h2 className="section-heading">Designed With Care for Homes in Vizianagaram</h2>
           </div>
           <p className="section-lead">
-            Explore how our five core principles bring modular design, reliable trades, and calm execution together
-            for your home.
+            Explore how our five core principles bring modular design, 18 specialized trades, and calm execution
+            together across Dasannapet, Jammu Narayana Puram Rural, and all of Vizianagaram, Andhra Pradesh.
           </p>
         </div>
 
@@ -246,9 +246,9 @@ export default function WhyChooseUs() {
         <div className="scope-builder">
           <div className="scope-builder__left">
             <span className="eyebrow" style={{ color: 'var(--color-gold-light)' }}>
-              Interactive Scope Planner
+              Interactive Scope Planner &middot; Vizianagaram
             </span>
-            <h3 className="scope-builder__title">Plan Your Home Interiors in 15 Seconds</h3>
+            <h3 className="scope-builder__title">Plan Your Vizianagaram Home Interiors in 15 Seconds</h3>
             <p className="scope-builder__desc">
               Select your property type and rooms below &mdash; we&apos;ll pre-fill your exact requirement straight
               into WhatsApp for quick guidance.

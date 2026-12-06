@@ -57,13 +57,14 @@ export default function ContactSection() {
     <section id="contact" className="section section--beige">
       <div className="container contact-grid">
           <div className="contact-card">
-            <span className="eyebrow">Contact Us</span>
+            <span className="eyebrow">Contact Us &middot; {BUSINESS_INFO.city}</span>
             <h2 className="section-heading" style={{ fontSize: '2.35rem', marginBottom: '12px' }}>
               {BUSINESS_INFO.name}
             </h2>
             <p style={{ color: 'var(--color-ink-muted)', fontSize: '0.96rem', lineHeight: 1.7 }}>
-              Whether you are designing a brand-new home or renovating individual rooms, reach out directly by phone or
-              WhatsApp to discuss your requirements.
+              Whether you are designing a brand-new home or renovating individual rooms in {BUSINESS_INFO.city},{' '}
+              {BUSINESS_INFO.state}, reach out directly by phone, WhatsApp, or visit our {BUSINESS_INFO.locality}{' '}
+              studio.
             </p>
 
             <div className="contact-info-list">

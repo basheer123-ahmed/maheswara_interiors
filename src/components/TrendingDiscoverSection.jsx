@@ -8,24 +8,28 @@ const TRENDING_IDEAS = [
     id: 'indian-contemporary',
     title: 'Top Indian Contemporary Styles',
     image: '/images/gallery-pooja.jpg',
+    position: 'center center',
     to: '/projects',
   },
   {
     id: 'modular-kitchen-bliss',
     title: 'Modular Kitchen & Dining Bliss',
-    image: '/images/service-modular-kitchen.jpg',
+    image: '/images/gallery-kitchen.jpg',
+    position: 'center center',
     to: '/projects',
   },
   {
     id: 'essential-spaces',
     title: 'Essential Bedroom Spaces',
-    image: '/images/service-wardrobes.jpg',
+    image: '/images/service-wallpaper.jpg',
+    position: 'center center',
     to: '/projects',
   },
   {
     id: 'living-fluted-tv',
-    title: 'Warm Fluted Living & TV Walls',
-    image: '/images/service-tv-unit.jpg',
+    title: 'Warm Fluted Living & Heritage Decor',
+    image: '/images/hero-living.jpg',
+    position: '28% center',
     to: '/projects',
   },
 ];
@@ -49,8 +53,8 @@ const INTERIOR_STYLES = [
     id: 'ivory-brass',
     name: 'Ivory Cashmere & Brass',
     swatch: '#e8d7be',
-    image: '/images/service-wardrobes.jpg',
-    note: 'Matte ivory laminates, champagne hardware & serene minimalist lines.',
+    image: '/images/service-pooja-unit.jpg',
+    note: 'Warm teak & backlit jaali craftsmanship paired with serene ivory finishes.',
   },
 ];
 
@@ -100,7 +104,7 @@ export default function TrendingDiscoverSection() {
       <div className="container">
         {/* 1. Trending Ideas */}
         <div className="discover-trending-head">
-          <h2 className="discover-section-title">Trending Ideas</h2>
+          <h2 className="discover-section-title">Trending Ideas in {BUSINESS_INFO.city}</h2>
           <Link to="/projects" className="discover-view-link">
             <span>View All</span>
             <ArrowRight size={15} />
@@ -112,8 +116,9 @@ export default function TrendingDiscoverSection() {
             <Link key={idea.id} to={idea.to} className="trending-idea-card" role="listitem">
               <img
                 src={idea.image}
-                alt={`${idea.title} by ${BUSINESS_INFO.shortName}`}
+                alt={`${idea.title} in ${BUSINESS_INFO.city} by ${BUSINESS_INFO.shortName}`}
                 className="trending-idea-card__img"
+                style={{ objectPosition: idea.position }}
                 loading="lazy"
               />
               <div className="trending-idea-card__scrim" aria-hidden="true" />
@@ -191,9 +196,9 @@ export default function TrendingDiscoverSection() {
               <div className="cost-estimator-card__head">
                 <span className="cost-estimator-card__bar" aria-hidden="true" />
                 <div>
-                  <h2 className="cost-estimator-card__title">Wondering about the cost?</h2>
+                  <h2 className="cost-estimator-card__title">Wondering about the cost in {BUSINESS_INFO.city}?</h2>
                   <p className="cost-estimator-card__sub">
-                    Get a free room-wise estimate for your home in {BUSINESS_INFO.city}.
+                    Get a free room-wise estimate from our {BUSINESS_INFO.locality} studio.
                   </p>
                 </div>
               </div>

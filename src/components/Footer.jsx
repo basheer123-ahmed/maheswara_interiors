@@ -23,8 +23,9 @@ export default function Footer() {
             </Link>
 
             <p style={{ fontSize: '0.9rem', color: 'rgba(250, 247, 242, 0.74)', lineHeight: 1.7, maxWidth: '320px' }}>
-              Residential interior design and complete home improvement solutions — crafting modern, functional, and
-              lasting spaces for everyday living.
+              Residential interior designers and complete home improvement studio in {BUSINESS_INFO.city},{' '}
+              {BUSINESS_INFO.state} &mdash; crafting modern, functional, and lasting spaces across{' '}
+              {BUSINESS_INFO.serviceAreas.slice(0, 5).join(', ')}.
             </p>
           </div>
 
@@ -109,9 +110,9 @@ export default function Footer() {
 
         <div className="footer-bottom">
           <span>
-            &copy; {currentYear} {BUSINESS_INFO.name}. All rights reserved.
+            &copy; {currentYear} {BUSINESS_INFO.name} &middot; {BUSINESS_INFO.city}, {BUSINESS_INFO.state} {BUSINESS_INFO.postalCode}
           </span>
-          <span>Residential Interiors &amp; Complete Home Improvement</span>
+          <span>Interior Designers &amp; Complete Home Improvement in {BUSINESS_INFO.city}</span>
         </div>
       </div>
     </footer>

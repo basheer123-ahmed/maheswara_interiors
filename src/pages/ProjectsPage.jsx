@@ -7,9 +7,9 @@ export default function ProjectsPage() {
     <>
       <PageBanner
         currentPage="Our Projects"
-        eyebrow="Project Gallery"
-        title="Residential Interiors & Signature Spaces"
-        description="Browse modular kitchens, living room TV walls, bespoke wardrobes, pooja rooms, false ceilings, and hall partitions."
+        eyebrow="Project Gallery · Vizianagaram"
+        title="Residential Interiors & Signature Spaces in Vizianagaram"
+        description="Browse modular kitchens, living room TV walls, bespoke wardrobes, pooja rooms, false ceilings, and hall partitions across Vizianagaram, Andhra Pradesh."
         backgroundImage="/images/gallery-living-tv.jpg"
       />
       <ProjectGallery />

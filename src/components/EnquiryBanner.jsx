@@ -7,9 +7,9 @@ export default function EnquiryBanner() {
       <div className="container">
         <div className="enquiry-banner__box">
           <div>
-            <span className="eyebrow">Ready to Transform Your Space?</span>
+            <span className="eyebrow">Ready to Transform Your Space in {BUSINESS_INFO.city}?</span>
             <h2 className="section-heading" style={{ fontSize: 'clamp(1.75rem, 2.8vw, 2.5rem)' }}>
-              Get a Personalized Interior Consultation Today
+              Book a Personalized Interior Consultation in {BUSINESS_INFO.city}
             </h2>
           </div>
 
